@@ -1,0 +1,176 @@
+{
+  "ssim_threshold": 0.921,
+  "models": [
+    "/home/claude/ui-vision/models/best.pt"
+  ],
+  "per_model": [
+    {
+      "model": "/home/claude/ui-vision/models/best.pt",
+      "results": {
+        "val": {
+          "SSIM": {
+            "match_ok": 40,
+            "mismatch_ok": 40,
+            "missed_bug": 10,
+            "false_alarm": 10,
+            "acc": 0.8
+          },
+          "CNN": {
+            "match_ok": 50,
+            "mismatch_ok": 47,
+            "missed_bug": 3,
+            "acc": 0.97
+          },
+          "Hybrid": {
+            "match_ok": 40,
+            "mismatch_ok": 49,
+            "false_alarm": 10,
+            "missed_bug": 1,
+            "acc": 0.89
+          }
+        },
+        "test": {
+          "SSIM": {
+            "match_ok": 50,
+            "mismatch_ok": 37,
+            "missed_bug": 13,
+            "acc": 0.87
+          },
+          "CNN": {
+            "match_ok": 50,
+            "mismatch_ok": 34,
+            "missed_bug": 16,
+            "acc": 0.84
+          },
+          "Hybrid": {
+            "match_ok": 50,
+            "mismatch_ok": 49,
+            "missed_bug": 1,
+            "acc": 0.99
+          }
+        },
+        "holdout": {
+          "SSIM": {
+            "match_ok": 43,
+            "missed_bug": 19,
+            "mismatch_ok": 31,
+            "false_alarm": 7,
+            "acc": 0.74
+          },
+          "CNN": {
+            "match_ok": 39,
+            "mismatch_ok": 42,
+            "missed_bug": 8,
+            "false_alarm": 11,
+            "acc": 0.81
+          },
+          "Hybrid": {
+            "match_ok": 34,
+            "mismatch_ok": 46,
+            "false_alarm": 16,
+            "missed_bug": 4,
+            "acc": 0.8
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "val": {
+      "SSIM": {
+        "mean": 0.8,
+        "std": 0.0,
+        "runs": [
+          0.8
+        ]
+      },
+      "CNN": {
+        "mean": 0.97,
+        "std": 0.0,
+        "runs": [
+          0.97
+        ]
+      },
+      "Hybrid": {
+        "mean": 0.89,
+        "std": 0.0,
+        "runs": [
+          0.89
+        ]
+      }
+    },
+    "test": {
+      "SSIM": {
+        "mean": 0.87,
+        "std": 0.0,
+        "runs": [
+          0.87
+        ]
+      },
+      "CNN": {
+        "mean": 0.84,
+        "std": 0.0,
+        "runs": [
+          0.84
+        ]
+      },
+      "Hybrid": {
+        "mean": 0.99,
+        "std": 0.0,
+        "runs": [
+          0.99
+        ]
+      }
+    },
+    "holdout": {
+      "SSIM": {
+        "mean": 0.74,
+        "std": 0.0,
+        "runs": [
+          0.74
+        ]
+      },
+      "CNN": {
+        "mean": 0.81,
+        "std": 0.0,
+        "runs": [
+          0.81
+        ]
+      },
+      "Hybrid": {
+        "mean": 0.8,
+        "std": 0.0,
+        "runs": [
+          0.8
+        ]
+      }
+    }
+  },
+  "test_errors_by_property": {
+    "font-size": {
+      "pairs": 14,
+      "cnn_missed": 6,
+      "ssim_missed": 0
+    },
+    "radius": {
+      "pairs": 13,
+      "cnn_missed": 1,
+      "ssim_missed": 9
+    },
+    "weight": {
+      "pairs": 11,
+      "cnn_missed": 7,
+      "ssim_missed": 4
+    },
+    "bg": {
+      "pairs": 12,
+      "cnn_missed": 0,
+      "ssim_missed": 3
+    },
+    "pad": {
+      "pairs": 19,
+      "cnn_missed": 6,
+      "ssim_missed": 0
+    }
+  }
+}

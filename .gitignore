@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Office lock files (created while a .docx is open)
+~$*
+
+# Extra models from multi_seed.py (large; best.pt is kept)
+models/seed*.pt
+
+# OS
+.DS_Store
+Thumbs.db

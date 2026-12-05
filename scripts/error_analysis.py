@@ -1,49 +1,10 @@
 import csv
 import json
 from collections import Counter
-from pathlib import Path
 
-import numpy as np
 import torch
-import torch.nn as nn
-from PIL import Image
-from torchvision import models
 
-ROOT = Path(__file__).resolve().parent.parent
-SAMPLES = ROOT / "dataset" / "samples"
-W, H, SCALE = 704, 256, 0.5
-SSIM_T = 0.921
-
-MEAN = torch.tensor([0.485, 0.456, 0.406]).view(1, 3, 1, 1)
-STD = torch.tensor([0.229, 0.224, 0.225]).view(1, 3, 1, 1)
-
-
-def load(path):
-    img = Image.open(path).convert("RGB")
-    canvas = Image.new("RGB", (W, H), (243, 244, 246))
-    canvas.paste(img, (0, 0))
-    canvas = canvas.resize((int(W * SCALE), int(H * SCALE)), Image.BILINEAR)
-    return torch.from_numpy(np.array(canvas)).permute(2, 0, 1)
-
-
-def prep(x):
-    return (x.float() / 255 - MEAN) / STD
-
-
-class SiameseNet(nn.Module):
-    def __init__(self):
-        super().__init__()
-        backbone = models.resnet18(weights=None)
-        backbone.fc = nn.Identity()
-        self.backbone = backbone
-        self.head = nn.Sequential(
-            nn.Linear(1024, 128), nn.ReLU(), nn.Dropout(0.3), nn.Linear(128, 2)
-        )
-
-    def forward(self, a, b):
-        f = self.backbone(torch.cat([a, b]))
-        fa, fb = f.chunk(2)
-        return self.head(torch.cat([(fa - fb).abs(), fa * fb], dim=1))
+from uivision import ROOT, SAMPLES, SSIM_T, SiameseNet, load, prep
 
 
 model = SiameseNet()

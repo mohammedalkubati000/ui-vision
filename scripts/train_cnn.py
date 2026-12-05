@@ -1,89 +1,67 @@
+"""
+Train the Siamese ResNet18 on the train components, keep the best epoch on validation.
+
+    python scripts/train_cnn.py                         # seed 0 -> models/best.pt (same as before)
+    python scripts/train_cnn.py --seed 1 --out models/seed1.pt
+
+Needs internet the first time (downloads the ImageNet weights of ResNet18).
+About 5-10 minutes on a laptop CPU.
+"""
+import argparse
 import csv
 import time
+
 import numpy as np
 import torch
 import torch.nn as nn
-from pathlib import Path
-from PIL import Image
-from torchvision import models
 
-torch.manual_seed(0)
-np.random.seed(0)
+from uivision import LABELS, MODEL_PATH, ROOT, SAMPLES, SPLIT, SiameseNet, load, prep
 
-ROOT = Path(__file__).resolve().parent.parent
-SAMPLES = ROOT / "dataset" / "samples"
-MODEL_DIR = ROOT / "models"
-MODEL_DIR.mkdir(exist_ok=True)
+parser = argparse.ArgumentParser()
+parser.add_argument("--seed", type=int, default=0)
+parser.add_argument("--out", default=str(MODEL_PATH))
+parser.add_argument("--epochs", type=int, default=8)
+args = parser.parse_args()
 
-SPLIT = {
-    "card": "train", "button": "train", "navbar": "train",
-    "alert": "val",
-    "form": "test",
-}
+torch.manual_seed(args.seed)
+np.random.seed(args.seed)
 
-W, H = 704, 256      # حجم اللوحة الثابتة
-SCALE = 0.5          # نصغّرها للنص عشان التدريب أسرع
-EPOCHS = 8
 BATCH = 16
 LR = 1e-4
-
-MEAN = torch.tensor([0.485, 0.456, 0.406]).view(1, 3, 1, 1)
-STD = torch.tensor([0.229, 0.224, 0.225]).view(1, 3, 1, 1)
-
-
-def load(path):
-    img = Image.open(path).convert("RGB")
-    canvas = Image.new("RGB", (W, H), (243, 244, 246))
-    canvas.paste(img, (0, 0))
-    canvas = canvas.resize((int(W * SCALE), int(H * SCALE)), Image.BILINEAR)
-    return torch.from_numpy(np.array(canvas)).permute(2, 0, 1)  # uint8
-
-
-def prep(x):
-    return (x.float() / 255 - MEAN) / STD
-
+OUT = ROOT / args.out if not args.out.startswith("/") else args.out
+(ROOT / "models").mkdir(exist_ok=True)
 
 print("Loading images...")
-raw = {"train": ([], [], []), "val": ([], [], []), "test": ([], [], [])}
-with open(ROOT / "dataset" / "labels.csv", encoding="utf-8") as f:
+raw = {s: ([], [], []) for s in ("train", "val", "test", "holdout")}
+with open(LABELS, encoding="utf-8") as f:
     for row in csv.DictReader(f):
         A, B, Y = raw[SPLIT[row["component"]]]
         A.append(load(SAMPLES / f"{row['id']}_design.png"))
         B.append(load(SAMPLES / f"{row['id']}_code.png"))
-        Y.append(1 if row["label"] == "match" else 0)
+        Y.append(1 if row["label"] == "match" else 0)   # 1 = match, 0 = mismatch
 
-data = {k: (torch.stack(v[0]), torch.stack(v[1]), torch.tensor(v[2])) for k, v in raw.items()}
+data = {k: (torch.stack(v[0]), torch.stack(v[1]), torch.tensor(v[2])) for k, v in raw.items() if v[2]}
 for k, v in data.items():
     print(f"{k}: {len(v[2])} pairs")
-
-
-class SiameseNet(nn.Module):
-    def __init__(self):
-        super().__init__()
-        backbone = models.resnet18(weights=models.ResNet18_Weights.DEFAULT)
-        backbone.fc = nn.Identity()
-        self.backbone = backbone
-        self.head = nn.Sequential(
-            nn.Linear(1024, 128), nn.ReLU(), nn.Dropout(0.3), nn.Linear(128, 2)
-        )
-
-    def forward(self, a, b):
-        f = self.backbone(torch.cat([a, b]))
-        fa, fb = f.chunk(2)
-        return self.head(torch.cat([(fa - fb).abs(), fa * fb], dim=1))
 
 
 @torch.no_grad()
 def predict(model, A, B):
     model.eval()
-    preds = []
-    for i in range(0, len(A), 32):
-        out = model(prep(A[i:i + 32]), prep(B[i:i + 32]))
-        preds.append(out.argmax(1))
-    return torch.cat(preds)
+    return torch.cat([model(prep(A[i:i + 32]), prep(B[i:i + 32])).argmax(1) for i in range(0, len(A), 32)])
 
 
-model = SiameseNet()
+def confusion(pred, y):
+    return {
+        "acc": (pred == y).float().mean().item(),
+        "match_ok": ((pred == 1) & (y == 1)).sum().item(),
+        "mismatch_ok": ((pred == 0) & (y == 0)).sum().item(),
+        "missed_bug": ((pred == 1) & (y == 0)).sum().item(),
+        "false_alarm": ((pred == 0) & (y == 1)).sum().item(),
+    }
+
+
+model = SiameseNet(pretrained=True)
 opt = torch.optim.AdamW(model.parameters(), lr=LR)
 loss_fn = nn.CrossEntropyLoss()
 
@@ -91,12 +69,13 @@ A_tr, B_tr, Y_tr = data["train"]
 A_va, B_va, Y_va = data["val"]
 best_val, best_epoch = 0.0, 0
 
-for epoch in range(1, EPOCHS + 1):
+for epoch in range(1, args.epochs + 1):
     t0 = time.time()
     model.train()
+    # Keep BatchNorm statistics from ImageNet. Without this the model collapsed to one class.
     for m in model.backbone.modules():
         if isinstance(m, nn.BatchNorm2d):
-            m.eval()   # نثبّت إحصائيات الـ BatchNorm المدرّبة مسبقاً
+            m.eval()
     perm = torch.randperm(len(Y_tr))
     total_loss = 0.0
     for i in range(0, len(perm), BATCH):
@@ -110,26 +89,20 @@ for epoch in range(1, EPOCHS + 1):
 
     pv = predict(model, A_va, B_va)
     val_acc = (pv == Y_va).float().mean().item()
-    print(f"   val predicted_match = {pv.float().mean().item():.0%}")
-    print(f"epoch {epoch}/{EPOCHS}  loss={total_loss / len(Y_tr):.4f}  "
-          f"val_acc={val_acc:.2%}  ({time.time() - t0:.0f}s)")
+    print(f"epoch {epoch}/{args.epochs}  loss={total_loss / len(Y_tr):.4f}  val_acc={val_acc:.2%}  "
+          f"val predicted_match={pv.float().mean().item():.0%}  ({time.time() - t0:.0f}s)")
 
     if val_acc > best_val:
         best_val, best_epoch = val_acc, epoch
-        torch.save(model.state_dict(), MODEL_DIR / "best.pt")
+        torch.save(model.state_dict(), OUT)
 
-print(f"\nbest val_acc = {best_val:.2%} (epoch {best_epoch})")
+print(f"\nbest val_acc = {best_val:.2%} (epoch {best_epoch}) -> saved {OUT}")
 
-# التقييم النهائي على الـ test (مرة وحدة بس)
-model.load_state_dict(torch.load(MODEL_DIR / "best.pt"))
-A_te, B_te, Y_te = data["test"]
-pred = predict(model, A_te, B_te)
-
-acc = (pred == Y_te).float().mean().item()
-tp = ((pred == 1) & (Y_te == 1)).sum().item()
-tn = ((pred == 0) & (Y_te == 0)).sum().item()
-fp = ((pred == 1) & (Y_te == 0)).sum().item()
-fn = ((pred == 0) & (Y_te == 1)).sum().item()
-
-print(f"TEST accuracy (form) = {acc:.2%}")
-print(f"Test confusion: TP(match ok)={tp}  TN(mismatch ok)={tn}  FP(missed bug)={fp}  FN(false alarm)={fn}")
+# Final scores: test and the clean hold-out, each measured once with the best epoch.
+model.load_state_dict(torch.load(OUT, weights_only=True))
+for split in ("test", "holdout"):
+    if split in data:
+        A, B, Y = data[split]
+        c = confusion(predict(model, A, B), Y)
+        print(f"{split.upper():8s} acc={c['acc']:.2%}  match_ok={c['match_ok']}  mismatch_ok={c['mismatch_ok']}  "
+              f"missed_bug={c['missed_bug']}  false_alarm={c['false_alarm']}")
