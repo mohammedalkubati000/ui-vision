@@ -2,7 +2,7 @@ import csv
 
 import torch
 
-from predict import ROOT, SSIM_T, SiameseNet, load, prep
+from uivision import ROOT, SSIM_T, SiameseNet, load, prep
 
 SAMPLES = ROOT / "dataset" / "samples"
 

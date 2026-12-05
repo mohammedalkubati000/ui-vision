@@ -1,0 +1,12 @@
+# Python 3.10 or newer
+torch>=2.2
+torchvision>=0.17
+numpy
+pillow
+opencv-python
+scikit-image
+matplotlib
+playwright          # only for generating the dataset (then run: playwright install chromium)
+fastapi
+uvicorn
+python-multipart    # needed by FastAPI for file uploads
