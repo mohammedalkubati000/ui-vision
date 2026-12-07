@@ -1,6 +1,6 @@
 # UI-Vision: Automated Design-to-Code Visual Match and Mismatch Classifier
 
-COMP 491 Computer Vision, individual course project. Student: Mohammed Alkubati (ID 221120353). Instructor: Dr. Mohammed Al Gabri. November 2026.
+COMP 491 Computer Vision, individual course project. Student: Mohammed Alkubati . Instructor: Dr. Mohammed Al Gabri. November 2026.
 
 > **Status (2026-12-07): the project is complete as a course submission.** The pipeline works end to end (dataset generation, SSIM baseline, Siamese CNN, evaluation, error analysis, API, dashboard) and the written report, Data Statement, AI Usage Log and contribution statement are in the repository. The evidence is limited: synthetic data, one design per component, generated labels. Read [Limitations](#11-limitations) before using any number.
 
