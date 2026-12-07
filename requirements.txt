@@ -1,0 +1,25 @@
+# UI-Vision - direct dependencies only (not a full `pip freeze`).
+# Install:  pip install -r requirements.txt
+# Tested with Python 3.13 (sandbox) and developed on Python 3.14 / Windows.
+
+# Dataset generation + screenshot capture (scripts/generate*.py, capture.py)
+# After installing, download the browser once:  python -m playwright install chromium
+playwright==1.65.2
+
+# SSIM baseline and image I/O (baseline*.py, predict.py, api.py)
+opencv-python==5.1.0.95
+scikit-image==0.26.0
+numpy==2.5.5
+pillow==13.0.0
+
+# Siamese ResNet18 (train_cnn.py, predict.py)
+torch==2.15.0
+torchvision==0.29.2
+
+# Evaluation figures (evaluate.py)
+matplotlib==3.11.2
+
+# Inference API used by the dashboard (api.py)
+fastapi==0.165.2
+uvicorn==0.55.0
+python-multipart==0.0.34

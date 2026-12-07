@@ -19,6 +19,7 @@ SPLIT = {
     "card": "train", "button": "train", "navbar": "train",
     "alert": "val",
     "form": "test",
+    "profile": "holdout",   # مكوّن مستقل: لا يُستخدم في التدريب ولا في اختيار النموذج
 }
 
 W, H = 704, 256      # حجم اللوحة الثابتة
@@ -44,9 +45,14 @@ def prep(x):
 
 
 print("Loading images...")
-raw = {"train": ([], [], []), "val": ([], [], []), "test": ([], [], [])}
+raw = {k: ([], [], []) for k in ("train", "val", "test", "holdout")}
 with open(ROOT / "dataset" / "labels.csv", encoding="utf-8") as f:
     for row in csv.DictReader(f):
+        if row["component"] not in SPLIT:
+            raise ValueError(
+                f"Component '{row['component']}' (id={row['id']}) is not in SPLIT; "
+                "add it to SPLIT explicitly instead of letting it be dropped."
+            )
         A, B, Y = raw[SPLIT[row["component"]]]
         A.append(load(SAMPLES / f"{row['id']}_design.png"))
         B.append(load(SAMPLES / f"{row['id']}_code.png"))
@@ -55,6 +61,9 @@ with open(ROOT / "dataset" / "labels.csv", encoding="utf-8") as f:
 data = {k: (torch.stack(v[0]), torch.stack(v[1]), torch.tensor(v[2])) for k, v in raw.items()}
 for k, v in data.items():
     print(f"{k}: {len(v[2])} pairs")
+with open(ROOT / "dataset" / "labels.csv", encoding="utf-8") as f:
+    n_rows = sum(1 for _ in csv.DictReader(f))
+assert sum(len(v[2]) for v in data.values()) == n_rows, "some labels.csv rows were dropped"
 
 
 class SiameseNet(nn.Module):

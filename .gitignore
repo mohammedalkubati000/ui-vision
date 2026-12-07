@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+.venv/
+env/
+
+# --- Microsoft Office temp / lock files (e.g. ~$-Vision_Project_1.docx) ---
+~$*
+.~lock.*#
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.vscode/
+
+# --- Secrets ---
+.env
+.env.*
+
+# --- Dashboard (Next.js) build output; dashboard/.gitignore also covers this ---
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+
+# --- Intentionally NOT ignored (tracked on purpose, for the demo / reproducibility) ---
+# dataset/samples/  (1200 generated PNGs)
+# models/best.pt    (45 MB trained weights)
+# If these are ever moved out of git (Git LFS / release asset), uncomment the lines
+# below AFTER running `git rm --cached` on them:
+# dataset/samples/
+# models/*.pt
+# --- Local transfer and backup files ---
+1/
+*.zip

@@ -1,0 +1,18 @@
+analysis,key,wrong,total,rate
+"missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled)",--bg,0,40,0.0
+"missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled)",--font-size,11,42,0.2619
+"missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled)",--pad,6,49,0.1224
+"missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled)",--radius,1,39,0.0256
+"missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled)",--weight,14,34,0.4118
+"false alarms: CNN said mismatch on a true match, by perturbed CSS variable (pooled)",--bg,6,38,0.1579
+"false alarms: CNN said mismatch on a true match, by perturbed CSS variable (pooled)",--font-size,2,47,0.0426
+"false alarms: CNN said mismatch on a true match, by perturbed CSS variable (pooled)",--pad,11,39,0.2821
+"false alarms: CNN said mismatch on a true match, by perturbed CSS variable (pooled)",--radius,5,49,0.102
+missed-bug rate by number of changed variables,1,22,96,0.2292
+missed-bug rate by number of changed variables,2,5,54,0.0926
+repeated setting: holdout/match,--pad=23px,7,7,1.0
+repeated setting: test/mismatch,--weight=900,5,5,1.0
+repeated setting: test/mismatch,--font-size=20px,4,8,0.5
+repeated setting: holdout/match,--pad=25px,4,8,0.5
+repeated setting: holdout/match,--radius=13px,3,7,0.4286
+repeated setting: holdout/mismatch,--weight=400,3,3,1.0

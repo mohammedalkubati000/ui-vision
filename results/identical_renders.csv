@@ -1,0 +1,4 @@
+component,different_change_values_same_image,example_ids
+alert,"{""--weight"": ""800""} | {""--weight"": ""900""}",alert_0045;alert_0073
+form,"{""--weight"": ""800""} | {""--weight"": ""900""}",form_0003;form_0017
+profile,"{""--weight"": ""300""} | {""--weight"": ""400""}",profile_0027;profile_0047

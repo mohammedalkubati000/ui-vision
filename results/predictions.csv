@@ -1,0 +1,301 @@
+id,split,component,label,ssim,ssim_pred,cnn_p_match,cnn_pred,hybrid_pred,change,design_image,code_image
+alert_0000,val,alert,match,0.999789,match,0.9982477426528931,match,match,"{""--bg"": ""#2560eb""}",dataset/samples/alert_0000_design.png,dataset/samples/alert_0000_code.png
+alert_0001,val,alert,mismatch,0.830898,mismatch,3.147002280456945e-05,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/alert_0001_design.png,dataset/samples/alert_0001_code.png
+alert_0002,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--radius"": ""11px""}",dataset/samples/alert_0002_design.png,dataset/samples/alert_0002_code.png
+alert_0003,val,alert,mismatch,0.683796,mismatch,0.33865416049957275,mismatch,mismatch,"{""--bg"": ""#bce1ec""}",dataset/samples/alert_0003_design.png,dataset/samples/alert_0003_code.png
+alert_0004,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0004_design.png,dataset/samples/alert_0004_code.png
+alert_0005,val,alert,mismatch,0.998774,match,7.008375000130962e-14,mismatch,mismatch,"{""--bg"": ""#46801a""}",dataset/samples/alert_0005_design.png,dataset/samples/alert_0005_code.png
+alert_0006,val,alert,match,0.8635,mismatch,0.9927453398704529,match,mismatch,"{""--font-size"": ""15.5px""}",dataset/samples/alert_0006_design.png,dataset/samples/alert_0006_code.png
+alert_0007,val,alert,mismatch,0.675603,mismatch,9.057209204854644e-09,mismatch,mismatch,"{""--pad"": ""8px""}",dataset/samples/alert_0007_design.png,dataset/samples/alert_0007_code.png
+alert_0008,val,alert,match,0.953105,match,0.9914897680282593,match,match,"{""--pad"": ""23px"", ""--radius"": ""11px""}",dataset/samples/alert_0008_design.png,dataset/samples/alert_0008_code.png
+alert_0009,val,alert,mismatch,0.80381,mismatch,1.0445840156400599e-12,mismatch,mismatch,"{""--pad"": ""36px""}",dataset/samples/alert_0009_design.png,dataset/samples/alert_0009_code.png
+alert_0010,val,alert,match,0.958106,match,0.9738881587982178,match,match,"{""--pad"": ""25px"", ""--bg"": ""#2262e9"", ""--radius"": ""11px""}",dataset/samples/alert_0010_design.png,dataset/samples/alert_0010_code.png
+alert_0011,val,alert,mismatch,0.76232,mismatch,1.2064288966939785e-05,mismatch,mismatch,"{""--weight"": ""400"", ""--bg"": ""#47f0e5""}",dataset/samples/alert_0011_design.png,dataset/samples/alert_0011_code.png
+alert_0012,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--radius"": ""11px""}",dataset/samples/alert_0012_design.png,dataset/samples/alert_0012_code.png
+alert_0013,val,alert,mismatch,0.814516,mismatch,2.622222716741618e-10,mismatch,mismatch,"{""--font-size"": ""11px"", ""--radius"": ""24px""}",dataset/samples/alert_0013_design.png,dataset/samples/alert_0013_code.png
+alert_0014,val,alert,match,0.860925,mismatch,0.9962496161460876,match,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2565ee"", ""--font-size"": ""16.5px""}",dataset/samples/alert_0014_design.png,dataset/samples/alert_0014_code.png
+alert_0015,val,alert,mismatch,0.689385,mismatch,6.897490825025221e-12,mismatch,mismatch,"{""--font-size"": ""24px"", ""--pad"": ""40px""}",dataset/samples/alert_0015_design.png,dataset/samples/alert_0015_code.png
+alert_0016,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--radius"": ""11px""}",dataset/samples/alert_0016_design.png,dataset/samples/alert_0016_code.png
+alert_0017,val,alert,mismatch,0.691007,mismatch,0.7239333987236023,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/alert_0017_design.png,dataset/samples/alert_0017_code.png
+alert_0018,val,alert,match,0.953467,match,0.9798246622085571,match,match,"{""--pad"": ""23px""}",dataset/samples/alert_0018_design.png,dataset/samples/alert_0018_code.png
+alert_0019,val,alert,mismatch,0.718443,mismatch,1.2315810263979765e-13,mismatch,mismatch,"{""--font-size"": ""20px"", ""--pad"": ""36px""}",dataset/samples/alert_0019_design.png,dataset/samples/alert_0019_code.png
+alert_0020,val,alert,match,0.958021,match,0.9711185097694397,match,match,"{""--pad"": ""25px"", ""--radius"": ""11px""}",dataset/samples/alert_0020_design.png,dataset/samples/alert_0020_code.png
+alert_0021,val,alert,mismatch,0.973814,match,0.997380793094635,match,match,"{""--weight"": ""400""}",dataset/samples/alert_0021_design.png,dataset/samples/alert_0021_code.png
+alert_0022,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0022_design.png,dataset/samples/alert_0022_code.png
+alert_0023,val,alert,mismatch,0.950297,match,2.1833020582562312e-05,mismatch,mismatch,"{""--bg"": ""#16b4ad""}",dataset/samples/alert_0023_design.png,dataset/samples/alert_0023_code.png
+alert_0024,val,alert,match,0.999797,match,0.9983038902282715,match,match,"{""--bg"": ""#2865eb""}",dataset/samples/alert_0024_design.png,dataset/samples/alert_0024_code.png
+alert_0025,val,alert,mismatch,0.903738,mismatch,7.250186939700143e-08,mismatch,mismatch,"{""--bg"": ""#20ea12""}",dataset/samples/alert_0025_design.png,dataset/samples/alert_0025_code.png
+alert_0026,val,alert,match,0.953467,match,0.9798246622085571,match,match,"{""--pad"": ""23px""}",dataset/samples/alert_0026_design.png,dataset/samples/alert_0026_code.png
+alert_0027,val,alert,mismatch,0.691007,mismatch,0.7239333987236023,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/alert_0027_design.png,dataset/samples/alert_0027_code.png
+alert_0028,val,alert,match,0.863024,mismatch,0.9961584210395813,match,mismatch,"{""--radius"": ""11px"", ""--font-size"": ""15.5px""}",dataset/samples/alert_0028_design.png,dataset/samples/alert_0028_code.png
+alert_0029,val,alert,mismatch,0.830761,mismatch,2.111729554599151e-05,mismatch,mismatch,"{""--weight"": ""300"", ""--font-size"": ""13px""}",dataset/samples/alert_0029_design.png,dataset/samples/alert_0029_code.png
+alert_0030,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0030_design.png,dataset/samples/alert_0030_code.png
+alert_0031,val,alert,mismatch,0.56807,mismatch,0.002455606823787093,mismatch,mismatch,"{""--bg"": ""#fefebc""}",dataset/samples/alert_0031_design.png,dataset/samples/alert_0031_code.png
+alert_0032,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0032_design.png,dataset/samples/alert_0032_code.png
+alert_0033,val,alert,mismatch,0.964261,match,6.583037759355648e-08,mismatch,mismatch,"{""--radius"": ""40px""}",dataset/samples/alert_0033_design.png,dataset/samples/alert_0033_code.png
+alert_0034,val,alert,match,0.999336,match,0.9957218170166016,match,match,"{""--bg"": ""#2462e8"", ""--radius"": ""13px""}",dataset/samples/alert_0034_design.png,dataset/samples/alert_0034_code.png
+alert_0035,val,alert,mismatch,0.753817,mismatch,8.852605706556345e-26,mismatch,mismatch,"{""--radius"": ""32px"", ""--bg"": ""#b3e415""}",dataset/samples/alert_0035_design.png,dataset/samples/alert_0035_code.png
+alert_0036,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0036_design.png,dataset/samples/alert_0036_code.png
+alert_0037,val,alert,mismatch,0.708739,mismatch,1.971246092580259e-05,mismatch,mismatch,"{""--pad"": ""48px"", ""--font-size"": ""24px""}",dataset/samples/alert_0037_design.png,dataset/samples/alert_0037_code.png
+alert_0038,val,alert,match,0.8635,mismatch,0.9927453398704529,match,mismatch,"{""--font-size"": ""15.5px""}",dataset/samples/alert_0038_design.png,dataset/samples/alert_0038_code.png
+alert_0039,val,alert,mismatch,0.647334,mismatch,5.7014172938352203e-08,mismatch,mismatch,"{""--font-size"": ""24px""}",dataset/samples/alert_0039_design.png,dataset/samples/alert_0039_code.png
+alert_0040,val,alert,match,0.999789,match,0.9978552460670471,match,match,"{""--bg"": ""#2261ee""}",dataset/samples/alert_0040_design.png,dataset/samples/alert_0040_code.png
+alert_0041,val,alert,mismatch,0.613377,mismatch,9.42634945794163e-12,mismatch,mismatch,"{""--pad"": ""48px"", ""--bg"": ""#e6bdbe""}",dataset/samples/alert_0041_design.png,dataset/samples/alert_0041_code.png
+alert_0042,val,alert,match,0.999998,match,0.998218834400177,match,match,"{""--bg"": ""#2364ea""}",dataset/samples/alert_0042_design.png,dataset/samples/alert_0042_code.png
+alert_0043,val,alert,mismatch,0.651081,mismatch,3.7994296597787525e-10,mismatch,mismatch,"{""--pad"": ""6px""}",dataset/samples/alert_0043_design.png,dataset/samples/alert_0043_code.png
+alert_0044,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0044_design.png,dataset/samples/alert_0044_code.png
+alert_0045,val,alert,mismatch,0.845036,mismatch,0.45443475246429443,mismatch,mismatch,"{""--weight"": ""900""}",dataset/samples/alert_0045_design.png,dataset/samples/alert_0045_code.png
+alert_0046,val,alert,match,0.864633,mismatch,0.9971747398376465,match,mismatch,"{""--pad"": ""25px"", ""--font-size"": ""15.5px""}",dataset/samples/alert_0046_design.png,dataset/samples/alert_0046_code.png
+alert_0047,val,alert,mismatch,0.996522,match,0.00023774904548190534,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/alert_0047_design.png,dataset/samples/alert_0047_code.png
+alert_0048,val,alert,match,0.999392,match,0.9964696168899536,match,match,"{""--radius"": ""13px""}",dataset/samples/alert_0048_design.png,dataset/samples/alert_0048_code.png
+alert_0049,val,alert,mismatch,0.728432,mismatch,2.206739023284665e-14,mismatch,mismatch,"{""--pad"": ""12px"", ""--weight"": ""400""}",dataset/samples/alert_0049_design.png,dataset/samples/alert_0049_code.png
+alert_0050,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0050_design.png,dataset/samples/alert_0050_code.png
+alert_0051,val,alert,mismatch,0.798912,mismatch,5.730414199852981e-24,mismatch,mismatch,"{""--bg"": ""#664779"", ""--pad"": ""36px""}",dataset/samples/alert_0051_design.png,dataset/samples/alert_0051_code.png
+alert_0052,val,alert,match,0.864633,mismatch,0.9971747398376465,match,mismatch,"{""--pad"": ""25px"", ""--font-size"": ""15.5px""}",dataset/samples/alert_0052_design.png,dataset/samples/alert_0052_code.png
+alert_0053,val,alert,mismatch,0.845036,mismatch,0.45443475246429443,mismatch,mismatch,"{""--weight"": ""900""}",dataset/samples/alert_0053_design.png,dataset/samples/alert_0053_code.png
+alert_0054,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0054_design.png,dataset/samples/alert_0054_code.png
+alert_0055,val,alert,mismatch,0.624763,mismatch,3.9319964243259166e-17,mismatch,mismatch,"{""--pad"": ""12px"", ""--bg"": ""#25e6ee""}",dataset/samples/alert_0055_design.png,dataset/samples/alert_0055_code.png
+alert_0056,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0056_design.png,dataset/samples/alert_0056_code.png
+alert_0057,val,alert,mismatch,0.819138,mismatch,5.9678415476930024e-21,mismatch,mismatch,"{""--font-size"": ""12px"", ""--bg"": ""#dd1c3f""}",dataset/samples/alert_0057_design.png,dataset/samples/alert_0057_code.png
+alert_0058,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--radius"": ""11px""}",dataset/samples/alert_0058_design.png,dataset/samples/alert_0058_code.png
+alert_0059,val,alert,mismatch,0.67419,mismatch,4.0411036604688644e-13,mismatch,mismatch,"{""--weight"": ""800"", ""--pad"": ""8px""}",dataset/samples/alert_0059_design.png,dataset/samples/alert_0059_code.png
+alert_0060,val,alert,match,0.999392,match,0.9964696168899536,match,match,"{""--radius"": ""13px""}",dataset/samples/alert_0060_design.png,dataset/samples/alert_0060_code.png
+alert_0061,val,alert,mismatch,0.647334,mismatch,5.7014172938352203e-08,mismatch,mismatch,"{""--font-size"": ""24px""}",dataset/samples/alert_0061_design.png,dataset/samples/alert_0061_code.png
+alert_0062,val,alert,match,0.953013,match,0.9788804650306702,match,match,"{""--pad"": ""23px"", ""--bg"": ""#2665ec""}",dataset/samples/alert_0062_design.png,dataset/samples/alert_0062_code.png
+alert_0063,val,alert,mismatch,0.651081,mismatch,3.7994296597787525e-10,mismatch,mismatch,"{""--pad"": ""6px""}",dataset/samples/alert_0063_design.png,dataset/samples/alert_0063_code.png
+alert_0064,val,alert,match,0.958625,match,0.9942692518234253,match,match,"{""--pad"": ""25px""}",dataset/samples/alert_0064_design.png,dataset/samples/alert_0064_code.png
+alert_0065,val,alert,mismatch,0.757371,mismatch,1.016370715278196e-17,mismatch,mismatch,"{""--pad"": ""48px"", ""--radius"": ""40px""}",dataset/samples/alert_0065_design.png,dataset/samples/alert_0065_code.png
+alert_0066,val,alert,match,0.958625,match,0.9942692518234253,match,match,"{""--pad"": ""25px""}",dataset/samples/alert_0066_design.png,dataset/samples/alert_0066_code.png
+alert_0067,val,alert,mismatch,0.996512,match,0.00015280475781764835,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/alert_0067_design.png,dataset/samples/alert_0067_code.png
+alert_0068,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--bg"": ""#2563eb"", ""--radius"": ""11px""}",dataset/samples/alert_0068_design.png,dataset/samples/alert_0068_code.png
+alert_0069,val,alert,mismatch,0.833453,mismatch,0.0027292075101286173,mismatch,mismatch,"{""--weight"": ""900"", ""--font-size"": ""12px""}",dataset/samples/alert_0069_design.png,dataset/samples/alert_0069_code.png
+alert_0070,val,alert,match,0.999455,match,0.9941710829734802,match,match,"{""--radius"": ""11px""}",dataset/samples/alert_0070_design.png,dataset/samples/alert_0070_code.png
+alert_0071,val,alert,mismatch,0.996522,match,0.00023774904548190534,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/alert_0071_design.png,dataset/samples/alert_0071_code.png
+alert_0072,val,alert,match,0.952984,match,0.9779411554336548,match,match,"{""--pad"": ""23px"", ""--bg"": ""#2566ec""}",dataset/samples/alert_0072_design.png,dataset/samples/alert_0072_code.png
+alert_0073,val,alert,mismatch,0.845036,mismatch,0.45443475246429443,mismatch,mismatch,"{""--weight"": ""800""}",dataset/samples/alert_0073_design.png,dataset/samples/alert_0073_code.png
+alert_0074,val,alert,match,0.953467,match,0.9798246622085571,match,match,"{""--pad"": ""23px""}",dataset/samples/alert_0074_design.png,dataset/samples/alert_0074_code.png
+alert_0075,val,alert,mismatch,0.996512,match,0.00015280475781764835,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/alert_0075_design.png,dataset/samples/alert_0075_code.png
+alert_0076,val,alert,match,0.855952,mismatch,0.9904804825782776,match,mismatch,"{""--pad"": ""25px"", ""--font-size"": ""16.5px""}",dataset/samples/alert_0076_design.png,dataset/samples/alert_0076_code.png
+alert_0077,val,alert,mismatch,0.725297,mismatch,8.552870292154093e-15,mismatch,mismatch,"{""--pad"": ""12px""}",dataset/samples/alert_0077_design.png,dataset/samples/alert_0077_code.png
+alert_0078,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0078_design.png,dataset/samples/alert_0078_code.png
+alert_0079,val,alert,mismatch,0.79781,mismatch,4.541016460279934e-05,mismatch,mismatch,"{""--pad"": ""36px"", ""--font-size"": ""12px""}",dataset/samples/alert_0079_design.png,dataset/samples/alert_0079_code.png
+alert_0080,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0080_design.png,dataset/samples/alert_0080_code.png
+alert_0081,val,alert,mismatch,0.791627,mismatch,1.788729719010007e-06,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/alert_0081_design.png,dataset/samples/alert_0081_code.png
+alert_0082,val,alert,match,0.999392,match,0.9964696168899536,match,match,"{""--radius"": ""13px""}",dataset/samples/alert_0082_design.png,dataset/samples/alert_0082_code.png
+alert_0083,val,alert,mismatch,0.652768,mismatch,2.8025926024355385e-10,mismatch,mismatch,"{""--weight"": ""400"", ""--pad"": ""6px""}",dataset/samples/alert_0083_design.png,dataset/samples/alert_0083_code.png
+alert_0084,val,alert,match,1.0,match,0.9983752965927124,match,match,{},dataset/samples/alert_0084_design.png,dataset/samples/alert_0084_code.png
+alert_0085,val,alert,mismatch,0.972118,match,7.697942130946101e-18,mismatch,mismatch,"{""--bg"": ""#cd1417""}",dataset/samples/alert_0085_design.png,dataset/samples/alert_0085_code.png
+alert_0086,val,alert,match,0.864633,mismatch,0.9971747398376465,match,mismatch,"{""--pad"": ""25px"", ""--font-size"": ""15.5px""}",dataset/samples/alert_0086_design.png,dataset/samples/alert_0086_code.png
+alert_0087,val,alert,mismatch,0.830898,mismatch,3.147002280456945e-05,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/alert_0087_design.png,dataset/samples/alert_0087_code.png
+alert_0088,val,alert,match,0.958625,match,0.9942692518234253,match,match,"{""--pad"": ""25px""}",dataset/samples/alert_0088_design.png,dataset/samples/alert_0088_code.png
+alert_0089,val,alert,mismatch,0.830898,mismatch,3.147002280456945e-05,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/alert_0089_design.png,dataset/samples/alert_0089_code.png
+alert_0090,val,alert,match,0.999997,match,0.997943103313446,match,match,"{""--bg"": ""#2465e8""}",dataset/samples/alert_0090_design.png,dataset/samples/alert_0090_code.png
+alert_0091,val,alert,mismatch,0.686977,mismatch,1.2022373315845976e-24,mismatch,mismatch,"{""--pad"": ""12px"", ""--radius"": ""40px""}",dataset/samples/alert_0091_design.png,dataset/samples/alert_0091_code.png
+alert_0092,val,alert,match,0.862718,mismatch,0.9848869442939758,match,mismatch,"{""--font-size"": ""16.5px""}",dataset/samples/alert_0092_design.png,dataset/samples/alert_0092_code.png
+alert_0093,val,alert,mismatch,0.829134,mismatch,2.673718518053647e-05,mismatch,mismatch,"{""--bg"": ""#103861""}",dataset/samples/alert_0093_design.png,dataset/samples/alert_0093_code.png
+alert_0094,val,alert,match,0.855952,mismatch,0.9904804825782776,match,mismatch,"{""--pad"": ""25px"", ""--font-size"": ""16.5px""}",dataset/samples/alert_0094_design.png,dataset/samples/alert_0094_code.png
+alert_0095,val,alert,mismatch,0.706462,mismatch,5.763451937923492e-09,mismatch,mismatch,"{""--pad"": ""40px"", ""--bg"": ""#6aa6f4""}",dataset/samples/alert_0095_design.png,dataset/samples/alert_0095_code.png
+alert_0096,val,alert,match,0.999392,match,0.9964696168899536,match,match,"{""--radius"": ""13px""}",dataset/samples/alert_0096_design.png,dataset/samples/alert_0096_code.png
+alert_0097,val,alert,mismatch,0.970336,match,0.00024389586178585887,mismatch,mismatch,"{""--weight"": ""400"", ""--radius"": ""2px""}",dataset/samples/alert_0097_design.png,dataset/samples/alert_0097_code.png
+alert_0098,val,alert,match,0.958377,match,0.9948295950889587,match,match,"{""--pad"": ""25px"", ""--bg"": ""#2466ea""}",dataset/samples/alert_0098_design.png,dataset/samples/alert_0098_code.png
+alert_0099,val,alert,mismatch,0.845036,mismatch,0.45443493127822876,mismatch,mismatch,"{""--weight"": ""900""}",dataset/samples/alert_0099_design.png,dataset/samples/alert_0099_code.png
+form_0000,test,form,match,0.996141,match,0.9996504783630371,match,match,"{""--font-size"": ""15.5px""}",dataset/samples/form_0000_design.png,dataset/samples/form_0000_code.png
+form_0001,test,form,mismatch,0.852077,mismatch,2.5052138880710118e-05,mismatch,mismatch,"{""--font-size"": ""20px"", ""--radius"": ""24px""}",dataset/samples/form_0001_design.png,dataset/samples/form_0001_code.png
+form_0002,test,form,match,0.999565,match,0.9994713664054871,match,match,"{""--radius"": ""13px""}",dataset/samples/form_0002_design.png,dataset/samples/form_0002_code.png
+form_0003,test,form,mismatch,0.863038,mismatch,0.9755233526229858,match,mismatch,"{""--weight"": ""900""}",dataset/samples/form_0003_design.png,dataset/samples/form_0003_code.png
+form_0004,test,form,match,0.999565,match,0.9994713664054871,match,match,"{""--radius"": ""13px""}",dataset/samples/form_0004_design.png,dataset/samples/form_0004_code.png
+form_0005,test,form,mismatch,0.983648,match,2.0451723990295366e-20,mismatch,mismatch,"{""--weight"": ""300"", ""--bg"": ""#7a7c19""}",dataset/samples/form_0005_design.png,dataset/samples/form_0005_code.png
+form_0006,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0006_design.png,dataset/samples/form_0006_code.png
+form_0007,test,form,mismatch,0.997507,match,0.003557348158210516,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/form_0007_design.png,dataset/samples/form_0007_code.png
+form_0008,test,form,match,0.999958,match,0.9996271133422852,match,match,"{""--bg"": ""#2661eb""}",dataset/samples/form_0008_design.png,dataset/samples/form_0008_code.png
+form_0009,test,form,mismatch,0.997514,match,0.0065836128778755665,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/form_0009_design.png,dataset/samples/form_0009_code.png
+form_0010,test,form,match,0.99614,match,0.9993022680282593,match,match,"{""--bg"": ""#2465e8"", ""--font-size"": ""15.5px""}",dataset/samples/form_0010_design.png,dataset/samples/form_0010_code.png
+form_0011,test,form,mismatch,0.770321,mismatch,4.2073243093909696e-05,mismatch,mismatch,"{""--pad"": ""36px"", ""--bg"": ""#5a12cb""}",dataset/samples/form_0011_design.png,dataset/samples/form_0011_code.png
+form_0012,test,form,match,0.995975,match,0.9995330572128296,match,match,"{""--bg"": ""#2766ea"", ""--font-size"": ""15.5px""}",dataset/samples/form_0012_design.png,dataset/samples/form_0012_code.png
+form_0013,test,form,mismatch,0.863038,mismatch,0.9755233526229858,match,mismatch,"{""--weight"": ""900""}",dataset/samples/form_0013_design.png,dataset/samples/form_0013_code.png
+form_0014,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0014_design.png,dataset/samples/form_0014_code.png
+form_0015,test,form,mismatch,0.990683,match,0.0336429625749588,mismatch,mismatch,"{""--radius"": ""2px"", ""--weight"": ""300""}",dataset/samples/form_0015_design.png,dataset/samples/form_0015_code.png
+form_0016,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0016_design.png,dataset/samples/form_0016_code.png
+form_0017,test,form,mismatch,0.863038,mismatch,0.9755233526229858,match,mismatch,"{""--weight"": ""800""}",dataset/samples/form_0017_design.png,dataset/samples/form_0017_code.png
+form_0018,test,form,match,0.999565,match,0.9994713664054871,match,match,"{""--radius"": ""13px""}",dataset/samples/form_0018_design.png,dataset/samples/form_0018_code.png
+form_0019,test,form,mismatch,0.788076,mismatch,0.9876760244369507,match,mismatch,"{""--weight"": ""900"", ""--pad"": ""48px""}",dataset/samples/form_0019_design.png,dataset/samples/form_0019_code.png
+form_0020,test,form,match,0.959229,match,0.9995723366737366,match,match,"{""--pad"": ""23px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0020_design.png,dataset/samples/form_0020_code.png
+form_0021,test,form,mismatch,0.990301,match,4.684557097789366e-06,mismatch,mismatch,"{""--radius"": ""24px""}",dataset/samples/form_0021_design.png,dataset/samples/form_0021_code.png
+form_0022,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0022_design.png,dataset/samples/form_0022_code.png
+form_0023,test,form,mismatch,0.673085,mismatch,2.9683910440780892e-08,mismatch,mismatch,"{""--bg"": ""#3cee9d"", ""--pad"": ""8px""}",dataset/samples/form_0023_design.png,dataset/samples/form_0023_code.png
+form_0024,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0024_design.png,dataset/samples/form_0024_code.png
+form_0025,test,form,mismatch,0.805908,mismatch,7.501915388274938e-05,mismatch,mismatch,"{""--pad"": ""48px""}",dataset/samples/form_0025_design.png,dataset/samples/form_0025_code.png
+form_0026,test,form,match,0.999958,match,0.999688982963562,match,match,"{""--bg"": ""#2661e9""}",dataset/samples/form_0026_design.png,dataset/samples/form_0026_code.png
+form_0027,test,form,mismatch,0.905051,mismatch,0.2685125470161438,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/form_0027_design.png,dataset/samples/form_0027_code.png
+form_0028,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0028_design.png,dataset/samples/form_0028_code.png
+form_0029,test,form,mismatch,0.756674,mismatch,0.03605316951870918,mismatch,mismatch,"{""--bg"": ""#29e4b9"", ""--font-size"": ""11px""}",dataset/samples/form_0029_design.png,dataset/samples/form_0029_code.png
+form_0030,test,form,match,0.964619,match,0.9988051652908325,match,match,"{""--bg"": ""#2864ec"", ""--radius"": ""11px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0030_design.png,dataset/samples/form_0030_code.png
+form_0031,test,form,mismatch,0.968274,match,2.5033701604115777e-05,mismatch,mismatch,"{""--bg"": ""#fa2ee4""}",dataset/samples/form_0031_design.png,dataset/samples/form_0031_code.png
+form_0032,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0032_design.png,dataset/samples/form_0032_code.png
+form_0033,test,form,mismatch,0.8615,mismatch,0.9991699457168579,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/form_0033_design.png,dataset/samples/form_0033_code.png
+form_0034,test,form,match,0.999565,match,0.9994713664054871,match,match,"{""--radius"": ""13px""}",dataset/samples/form_0034_design.png,dataset/samples/form_0034_code.png
+form_0035,test,form,mismatch,0.74298,mismatch,2.6030524957754153e-10,mismatch,mismatch,"{""--bg"": ""#17d8b0"", ""--pad"": ""48px""}",dataset/samples/form_0035_design.png,dataset/samples/form_0035_code.png
+form_0036,test,form,match,0.958747,match,0.9988449811935425,match,match,"{""--pad"": ""23px"", ""--radius"": ""13px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0036_design.png,dataset/samples/form_0036_code.png
+form_0037,test,form,mismatch,0.799783,mismatch,8.725725697544817e-10,mismatch,mismatch,"{""--bg"": ""#d7bfc3""}",dataset/samples/form_0037_design.png,dataset/samples/form_0037_code.png
+form_0038,test,form,match,0.996141,match,0.9996504783630371,match,match,"{""--font-size"": ""15.5px""}",dataset/samples/form_0038_design.png,dataset/samples/form_0038_code.png
+form_0039,test,form,mismatch,0.823452,mismatch,0.00015880238788668066,mismatch,mismatch,"{""--weight"": ""400"", ""--pad"": ""40px""}",dataset/samples/form_0039_design.png,dataset/samples/form_0039_code.png
+form_0040,test,form,match,0.999959,match,0.9987123012542725,match,match,"{""--bg"": ""#2366e8""}",dataset/samples/form_0040_design.png,dataset/samples/form_0040_code.png
+form_0041,test,form,mismatch,0.8615,mismatch,0.9991699457168579,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/form_0041_design.png,dataset/samples/form_0041_code.png
+form_0042,test,form,match,0.995707,match,0.9996305704116821,match,match,"{""--radius"": ""13px"", ""--font-size"": ""15.5px""}",dataset/samples/form_0042_design.png,dataset/samples/form_0042_code.png
+form_0043,test,form,mismatch,0.786411,mismatch,0.9919009804725647,match,mismatch,"{""--pad"": ""48px"", ""--font-size"": ""20px""}",dataset/samples/form_0043_design.png,dataset/samples/form_0043_code.png
+form_0044,test,form,match,0.996141,match,0.9996504783630371,match,match,"{""--font-size"": ""15.5px""}",dataset/samples/form_0044_design.png,dataset/samples/form_0044_code.png
+form_0045,test,form,mismatch,0.848012,mismatch,0.15044064819812775,mismatch,mismatch,"{""--font-size"": ""11px""}",dataset/samples/form_0045_design.png,dataset/samples/form_0045_code.png
+form_0046,test,form,match,0.996141,match,0.9996504783630371,match,match,"{""--font-size"": ""15.5px""}",dataset/samples/form_0046_design.png,dataset/samples/form_0046_code.png
+form_0047,test,form,mismatch,0.997514,match,0.0065836128778755665,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/form_0047_design.png,dataset/samples/form_0047_code.png
+form_0048,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0048_design.png,dataset/samples/form_0048_code.png
+form_0049,test,form,mismatch,0.905051,mismatch,0.2685125470161438,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/form_0049_design.png,dataset/samples/form_0049_code.png
+form_0050,test,form,match,0.996141,match,0.9996504783630371,match,match,"{""--font-size"": ""15.5px""}",dataset/samples/form_0050_design.png,dataset/samples/form_0050_code.png
+form_0051,test,form,mismatch,0.829986,mismatch,2.129517679646096e-19,mismatch,mismatch,"{""--font-size"": ""20px"", ""--bg"": ""#998c1f""}",dataset/samples/form_0051_design.png,dataset/samples/form_0051_code.png
+form_0052,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0052_design.png,dataset/samples/form_0052_code.png
+form_0053,test,form,mismatch,0.800774,mismatch,7.567631243876605e-11,mismatch,mismatch,"{""--radius"": ""24px"", ""--pad"": ""48px""}",dataset/samples/form_0053_design.png,dataset/samples/form_0053_code.png
+form_0054,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0054_design.png,dataset/samples/form_0054_code.png
+form_0055,test,form,mismatch,0.863038,mismatch,0.9755233526229858,match,mismatch,"{""--weight"": ""900""}",dataset/samples/form_0055_design.png,dataset/samples/form_0055_code.png
+form_0056,test,form,match,0.969276,match,0.9981020092964172,match,match,"{""--pad"": ""25px"", ""--bg"": ""#2362ee""}",dataset/samples/form_0056_design.png,dataset/samples/form_0056_code.png
+form_0057,test,form,mismatch,0.8615,mismatch,0.9991699457168579,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/form_0057_design.png,dataset/samples/form_0057_code.png
+form_0058,test,form,match,0.964922,match,0.9989809393882751,match,match,"{""--radius"": ""11px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0058_design.png,dataset/samples/form_0058_code.png
+form_0059,test,form,mismatch,0.791291,mismatch,0.982096791267395,match,mismatch,"{""--pad"": ""12px"", ""--radius"": ""0px""}",dataset/samples/form_0059_design.png,dataset/samples/form_0059_code.png
+form_0060,test,form,match,0.999565,match,0.9994713664054871,match,match,"{""--radius"": ""13px""}",dataset/samples/form_0060_design.png,dataset/samples/form_0060_code.png
+form_0061,test,form,mismatch,0.762904,mismatch,0.8532426357269287,match,mismatch,"{""--pad"": ""8px"", ""--font-size"": ""22px""}",dataset/samples/form_0061_design.png,dataset/samples/form_0061_code.png
+form_0062,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0062_design.png,dataset/samples/form_0062_code.png
+form_0063,test,form,mismatch,0.993169,match,0.9975408315658569,match,match,"{""--weight"": ""300""}",dataset/samples/form_0063_design.png,dataset/samples/form_0063_code.png
+form_0064,test,form,match,0.967636,match,0.9993915557861328,match,match,"{""--pad"": ""23px"", ""--radius"": ""13px""}",dataset/samples/form_0064_design.png,dataset/samples/form_0064_code.png
+form_0065,test,form,mismatch,0.800147,mismatch,7.710941260508086e-12,mismatch,mismatch,"{""--font-size"": ""20px"", ""--bg"": ""#7aa490""}",dataset/samples/form_0065_design.png,dataset/samples/form_0065_code.png
+form_0066,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0066_design.png,dataset/samples/form_0066_code.png
+form_0067,test,form,mismatch,0.805908,mismatch,7.501915388274938e-05,mismatch,mismatch,"{""--pad"": ""48px""}",dataset/samples/form_0067_design.png,dataset/samples/form_0067_code.png
+form_0068,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0068_design.png,dataset/samples/form_0068_code.png
+form_0069,test,form,mismatch,0.822387,mismatch,0.00015048902423586696,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/form_0069_design.png,dataset/samples/form_0069_code.png
+form_0070,test,form,match,0.995707,match,0.9996305704116821,match,match,"{""--radius"": ""13px"", ""--font-size"": ""15.5px""}",dataset/samples/form_0070_design.png,dataset/samples/form_0070_code.png
+form_0071,test,form,mismatch,0.901278,mismatch,1.2173319191788323e-05,mismatch,mismatch,"{""--bg"": ""#c27dff""}",dataset/samples/form_0071_design.png,dataset/samples/form_0071_code.png
+form_0072,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0072_design.png,dataset/samples/form_0072_code.png
+form_0073,test,form,mismatch,0.982392,match,4.336348169431403e-09,mismatch,mismatch,"{""--radius"": ""32px""}",dataset/samples/form_0073_design.png,dataset/samples/form_0073_code.png
+form_0074,test,form,match,0.96877,match,0.9975104331970215,match,match,"{""--pad"": ""25px"", ""--bg"": ""#2764eb"", ""--radius"": ""11px""}",dataset/samples/form_0074_design.png,dataset/samples/form_0074_code.png
+form_0075,test,form,mismatch,0.748521,mismatch,0.7174457311630249,match,mismatch,"{""--pad"": ""6px""}",dataset/samples/form_0075_design.png,dataset/samples/form_0075_code.png
+form_0076,test,form,match,0.964922,match,0.9989809393882751,match,match,"{""--radius"": ""11px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0076_design.png,dataset/samples/form_0076_code.png
+form_0077,test,form,mismatch,0.822387,mismatch,0.00015048902423586696,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/form_0077_design.png,dataset/samples/form_0077_code.png
+form_0078,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0078_design.png,dataset/samples/form_0078_code.png
+form_0079,test,form,mismatch,0.822387,mismatch,0.00015048902423586696,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/form_0079_design.png,dataset/samples/form_0079_code.png
+form_0080,test,form,match,0.965304,match,0.9994496703147888,match,match,"{""--bg"": ""#2665ea"", ""--font-size"": ""16.5px""}",dataset/samples/form_0080_design.png,dataset/samples/form_0080_code.png
+form_0081,test,form,mismatch,0.748521,mismatch,0.7174457311630249,match,mismatch,"{""--pad"": ""6px""}",dataset/samples/form_0081_design.png,dataset/samples/form_0081_code.png
+form_0082,test,form,match,0.965348,match,0.9994714856147766,match,match,"{""--bg"": ""#2664ea"", ""--font-size"": ""16.5px""}",dataset/samples/form_0082_design.png,dataset/samples/form_0082_code.png
+form_0083,test,form,mismatch,0.863038,mismatch,0.9755233526229858,match,mismatch,"{""--weight"": ""900""}",dataset/samples/form_0083_design.png,dataset/samples/form_0083_code.png
+form_0084,test,form,match,0.999958,match,0.9997208714485168,match,match,"{""--bg"": ""#2761ea""}",dataset/samples/form_0084_design.png,dataset/samples/form_0084_code.png
+form_0085,test,form,mismatch,0.79788,mismatch,0.0015721718082204461,mismatch,mismatch,"{""--pad"": ""36px"", ""--font-size"": ""20px""}",dataset/samples/form_0085_design.png,dataset/samples/form_0085_code.png
+form_0086,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0086_design.png,dataset/samples/form_0086_code.png
+form_0087,test,form,mismatch,0.982392,match,4.336348169431403e-09,mismatch,mismatch,"{""--radius"": ""32px""}",dataset/samples/form_0087_design.png,dataset/samples/form_0087_code.png
+form_0088,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0088_design.png,dataset/samples/form_0088_code.png
+form_0089,test,form,mismatch,0.702069,mismatch,1.5941223594796976e-16,mismatch,mismatch,"{""--pad"": ""8px"", ""--bg"": ""#f38a17""}",dataset/samples/form_0089_design.png,dataset/samples/form_0089_code.png
+form_0090,test,form,match,0.964922,match,0.9989809393882751,match,match,"{""--radius"": ""11px"", ""--font-size"": ""16.5px""}",dataset/samples/form_0090_design.png,dataset/samples/form_0090_code.png
+form_0091,test,form,mismatch,0.935171,match,1.879137828923337e-16,mismatch,mismatch,"{""--bg"": ""#49cb27""}",dataset/samples/form_0091_design.png,dataset/samples/form_0091_code.png
+form_0092,test,form,match,0.968145,match,0.9986461997032166,match,match,"{""--pad"": ""23px""}",dataset/samples/form_0092_design.png,dataset/samples/form_0092_code.png
+form_0093,test,form,mismatch,0.990676,match,0.015081365592777729,mismatch,mismatch,"{""--weight"": ""400"", ""--radius"": ""0px""}",dataset/samples/form_0093_design.png,dataset/samples/form_0093_code.png
+form_0094,test,form,match,0.995707,match,0.9996305704116821,match,match,"{""--radius"": ""13px"", ""--font-size"": ""15.5px""}",dataset/samples/form_0094_design.png,dataset/samples/form_0094_code.png
+form_0095,test,form,mismatch,0.819541,mismatch,0.8819352388381958,match,mismatch,"{""--font-size"": ""22px""}",dataset/samples/form_0095_design.png,dataset/samples/form_0095_code.png
+form_0096,test,form,match,0.965322,match,0.9994319081306458,match,match,"{""--font-size"": ""16.5px""}",dataset/samples/form_0096_design.png,dataset/samples/form_0096_code.png
+form_0097,test,form,mismatch,0.997514,match,0.0065836189314723015,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/form_0097_design.png,dataset/samples/form_0097_code.png
+form_0098,test,form,match,1.0,match,0.9997497200965881,match,match,{},dataset/samples/form_0098_design.png,dataset/samples/form_0098_code.png
+form_0099,test,form,mismatch,0.76432,mismatch,5.3598098181950604e-11,mismatch,mismatch,"{""--radius"": ""40px"", ""--pad"": ""12px""}",dataset/samples/form_0099_design.png,dataset/samples/form_0099_code.png
+profile_0000,holdout,profile,match,0.999946,match,0.8755932450294495,match,match,"{""--bg"": ""#2860eb""}",dataset/samples/profile_0000_design.png,dataset/samples/profile_0000_code.png
+profile_0001,holdout,profile,mismatch,0.930665,match,6.569179731741315e-06,mismatch,mismatch,"{""--bg"": ""#45acaa""}",dataset/samples/profile_0001_design.png,dataset/samples/profile_0001_code.png
+profile_0002,holdout,profile,match,0.999946,match,0.8867802023887634,match,match,"{""--bg"": ""#2566e8""}",dataset/samples/profile_0002_design.png,dataset/samples/profile_0002_code.png
+profile_0003,holdout,profile,mismatch,0.891602,mismatch,0.7582002878189087,match,mismatch,"{""--weight"": ""900""}",dataset/samples/profile_0003_design.png,dataset/samples/profile_0003_code.png
+profile_0004,holdout,profile,match,0.905635,mismatch,0.013514668680727482,mismatch,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2361ee"", ""--font-size"": ""16.5px""}",dataset/samples/profile_0004_design.png,dataset/samples/profile_0004_code.png
+profile_0005,holdout,profile,mismatch,0.932136,match,2.0145094481449632e-09,mismatch,mismatch,"{""--radius"": ""32px"", ""--weight"": ""300""}",dataset/samples/profile_0005_design.png,dataset/samples/profile_0005_code.png
+profile_0006,holdout,profile,match,0.914348,mismatch,0.7865949273109436,match,mismatch,"{""--font-size"": ""16.5px""}",dataset/samples/profile_0006_design.png,dataset/samples/profile_0006_code.png
+profile_0007,holdout,profile,mismatch,0.953899,match,1.5370046346774302e-09,mismatch,mismatch,"{""--radius"": ""40px""}",dataset/samples/profile_0007_design.png,dataset/samples/profile_0007_code.png
+profile_0008,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0008_design.png,dataset/samples/profile_0008_code.png
+profile_0009,holdout,profile,mismatch,0.790727,mismatch,2.0079371552128578e-06,mismatch,mismatch,"{""--font-size"": ""24px""}",dataset/samples/profile_0009_design.png,dataset/samples/profile_0009_code.png
+profile_0010,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0010_design.png,dataset/samples/profile_0010_code.png
+profile_0011,holdout,profile,mismatch,0.829316,mismatch,1.3424531175587617e-07,mismatch,mismatch,"{""--pad"": ""48px"", ""--radius"": ""24px""}",dataset/samples/profile_0011_design.png,dataset/samples/profile_0011_code.png
+profile_0012,holdout,profile,match,0.982439,match,0.2545212507247925,mismatch,mismatch,"{""--pad"": ""25px""}",dataset/samples/profile_0012_design.png,dataset/samples/profile_0012_code.png
+profile_0013,holdout,profile,mismatch,0.893031,mismatch,0.46535757184028625,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/profile_0013_design.png,dataset/samples/profile_0013_code.png
+profile_0014,holdout,profile,match,0.976907,match,0.020639337599277496,mismatch,mismatch,"{""--pad"": ""23px""}",dataset/samples/profile_0014_design.png,dataset/samples/profile_0014_code.png
+profile_0015,holdout,profile,mismatch,0.953899,match,1.5370046346774302e-09,mismatch,mismatch,"{""--radius"": ""40px""}",dataset/samples/profile_0015_design.png,dataset/samples/profile_0015_code.png
+profile_0016,holdout,profile,match,0.999215,match,0.8731803894042969,match,match,"{""--radius"": ""13px""}",dataset/samples/profile_0016_design.png,dataset/samples/profile_0016_code.png
+profile_0017,holdout,profile,mismatch,0.750008,mismatch,5.402886017691344e-05,mismatch,mismatch,"{""--bg"": ""#c1ec16"", ""--radius"": ""0px""}",dataset/samples/profile_0017_design.png,dataset/samples/profile_0017_code.png
+profile_0018,holdout,profile,match,0.975895,match,0.02444896101951599,mismatch,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2862ed"", ""--radius"": ""13px""}",dataset/samples/profile_0018_design.png,dataset/samples/profile_0018_code.png
+profile_0019,holdout,profile,mismatch,0.83367,mismatch,0.17923182249069214,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/profile_0019_design.png,dataset/samples/profile_0019_code.png
+profile_0020,holdout,profile,match,0.981649,match,0.5479389429092407,match,match,"{""--pad"": ""25px"", ""--radius"": ""11px""}",dataset/samples/profile_0020_design.png,dataset/samples/profile_0020_code.png
+profile_0021,holdout,profile,mismatch,0.83367,mismatch,0.17923182249069214,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/profile_0021_design.png,dataset/samples/profile_0021_code.png
+profile_0022,holdout,profile,match,0.914348,mismatch,0.7865949273109436,match,mismatch,"{""--font-size"": ""16.5px""}",dataset/samples/profile_0022_design.png,dataset/samples/profile_0022_code.png
+profile_0023,holdout,profile,mismatch,0.893031,mismatch,0.46535757184028625,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/profile_0023_design.png,dataset/samples/profile_0023_code.png
+profile_0024,holdout,profile,match,0.999265,match,0.8381367921829224,match,match,"{""--bg"": ""#2761eb"", ""--radius"": ""11px""}",dataset/samples/profile_0024_design.png,dataset/samples/profile_0024_code.png
+profile_0025,holdout,profile,mismatch,0.835469,mismatch,0.13295434415340424,mismatch,mismatch,"{""--pad"": ""48px""}",dataset/samples/profile_0025_design.png,dataset/samples/profile_0025_code.png
+profile_0026,holdout,profile,match,0.98183,match,0.10025615245103836,mismatch,mismatch,"{""--pad"": ""25px"", ""--radius"": ""13px""}",dataset/samples/profile_0026_design.png,dataset/samples/profile_0026_code.png
+profile_0027,holdout,profile,mismatch,0.963916,match,0.7890560030937195,match,match,"{""--weight"": ""400""}",dataset/samples/profile_0027_design.png,dataset/samples/profile_0027_code.png
+profile_0028,holdout,profile,match,0.999298,match,0.8216938972473145,match,match,"{""--radius"": ""11px""}",dataset/samples/profile_0028_design.png,dataset/samples/profile_0028_code.png
+profile_0029,holdout,profile,mismatch,0.9955,match,8.972862815426197e-06,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/profile_0029_design.png,dataset/samples/profile_0029_code.png
+profile_0030,holdout,profile,match,0.999215,match,0.8731803894042969,match,match,"{""--radius"": ""13px""}",dataset/samples/profile_0030_design.png,dataset/samples/profile_0030_code.png
+profile_0031,holdout,profile,mismatch,0.932136,match,2.0145094481449632e-09,mismatch,mismatch,"{""--radius"": ""32px"", ""--weight"": ""300""}",dataset/samples/profile_0031_design.png,dataset/samples/profile_0031_code.png
+profile_0032,holdout,profile,match,0.931637,match,0.6405001282691956,match,match,"{""--pad"": ""25px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0032_design.png,dataset/samples/profile_0032_code.png
+profile_0033,holdout,profile,mismatch,0.883918,mismatch,1.3609064097863666e-08,mismatch,mismatch,"{""--weight"": ""800"", ""--bg"": ""#2f8b7c""}",dataset/samples/profile_0033_design.png,dataset/samples/profile_0033_code.png
+profile_0034,holdout,profile,match,0.982519,match,0.16173072159290314,mismatch,mismatch,"{""--pad"": ""25px"", ""--bg"": ""#2264e8""}",dataset/samples/profile_0034_design.png,dataset/samples/profile_0034_code.png
+profile_0035,holdout,profile,mismatch,0.983569,match,9.006340391894997e-16,mismatch,mismatch,"{""--bg"": ""#89762b""}",dataset/samples/profile_0035_design.png,dataset/samples/profile_0035_code.png
+profile_0036,holdout,profile,match,0.999945,match,0.8736563324928284,match,match,"{""--bg"": ""#2664e9""}",dataset/samples/profile_0036_design.png,dataset/samples/profile_0036_code.png
+profile_0037,holdout,profile,mismatch,0.752192,mismatch,3.4106436748239545e-17,mismatch,mismatch,"{""--bg"": ""#fccb0e"", ""--radius"": ""24px""}",dataset/samples/profile_0037_design.png,dataset/samples/profile_0037_code.png
+profile_0038,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0038_design.png,dataset/samples/profile_0038_code.png
+profile_0039,holdout,profile,mismatch,0.896231,mismatch,0.5557060241699219,match,mismatch,"{""--font-size"": ""12px""}",dataset/samples/profile_0039_design.png,dataset/samples/profile_0039_code.png
+profile_0040,holdout,profile,match,0.999558,match,0.9090756177902222,match,match,"{""--bg"": ""#2866ec""}",dataset/samples/profile_0040_design.png,dataset/samples/profile_0040_code.png
+profile_0041,holdout,profile,mismatch,0.592782,mismatch,0.03657248616218567,mismatch,mismatch,"{""--font-size"": ""24px"", ""--pad"": ""6px""}",dataset/samples/profile_0041_design.png,dataset/samples/profile_0041_code.png
+profile_0042,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0042_design.png,dataset/samples/profile_0042_code.png
+profile_0043,holdout,profile,mismatch,0.963916,match,0.7890560030937195,match,match,"{""--weight"": ""400""}",dataset/samples/profile_0043_design.png,dataset/samples/profile_0043_code.png
+profile_0044,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0044_design.png,dataset/samples/profile_0044_code.png
+profile_0045,holdout,profile,mismatch,0.9955,match,8.972862815426197e-06,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/profile_0045_design.png,dataset/samples/profile_0045_code.png
+profile_0046,holdout,profile,match,0.999298,match,0.8216938972473145,match,match,"{""--radius"": ""11px""}",dataset/samples/profile_0046_design.png,dataset/samples/profile_0046_code.png
+profile_0047,holdout,profile,mismatch,0.963916,match,0.7890560030937195,match,match,"{""--weight"": ""300""}",dataset/samples/profile_0047_design.png,dataset/samples/profile_0047_code.png
+profile_0048,holdout,profile,match,0.914212,mismatch,0.8609044551849365,match,mismatch,"{""--bg"": ""#2464ee"", ""--font-size"": ""16.5px""}",dataset/samples/profile_0048_design.png,dataset/samples/profile_0048_code.png
+profile_0049,holdout,profile,mismatch,0.84454,mismatch,0.7303829789161682,match,mismatch,"{""--font-size"": ""20px""}",dataset/samples/profile_0049_design.png,dataset/samples/profile_0049_code.png
+profile_0050,holdout,profile,match,0.982439,match,0.2545212507247925,mismatch,mismatch,"{""--pad"": ""25px""}",dataset/samples/profile_0050_design.png,dataset/samples/profile_0050_code.png
+profile_0051,holdout,profile,mismatch,0.859822,mismatch,1.10083875348721e-09,mismatch,mismatch,"{""--radius"": ""32px"", ""--weight"": ""800""}",dataset/samples/profile_0051_design.png,dataset/samples/profile_0051_code.png
+profile_0052,holdout,profile,match,0.931637,match,0.6405001282691956,match,match,"{""--pad"": ""25px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0052_design.png,dataset/samples/profile_0052_code.png
+profile_0053,holdout,profile,mismatch,0.715337,mismatch,0.000873080687597394,mismatch,mismatch,"{""--pad"": ""6px""}",dataset/samples/profile_0053_design.png,dataset/samples/profile_0053_code.png
+profile_0054,holdout,profile,match,0.999298,match,0.8216938972473145,match,match,"{""--radius"": ""11px""}",dataset/samples/profile_0054_design.png,dataset/samples/profile_0054_code.png
+profile_0055,holdout,profile,mismatch,0.862136,mismatch,9.262874481884787e-20,mismatch,mismatch,"{""--bg"": ""#bd7110"", ""--weight"": ""900""}",dataset/samples/profile_0055_design.png,dataset/samples/profile_0055_code.png
+profile_0056,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0056_design.png,dataset/samples/profile_0056_code.png
+profile_0057,holdout,profile,mismatch,0.830383,mismatch,0.06220674514770508,mismatch,mismatch,"{""--font-size"": ""13px"", ""--pad"": ""48px""}",dataset/samples/profile_0057_design.png,dataset/samples/profile_0057_code.png
+profile_0058,holdout,profile,match,0.913563,mismatch,0.7128701210021973,match,mismatch,"{""--radius"": ""13px"", ""--font-size"": ""16.5px""}",dataset/samples/profile_0058_design.png,dataset/samples/profile_0058_code.png
+profile_0059,holdout,profile,mismatch,0.9955,match,8.972862815426197e-06,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/profile_0059_design.png,dataset/samples/profile_0059_code.png
+profile_0060,holdout,profile,match,0.930564,match,0.5226090550422668,match,match,"{""--radius"": ""11px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0060_design.png,dataset/samples/profile_0060_code.png
+profile_0061,holdout,profile,mismatch,0.624401,mismatch,0.0011023060651496053,mismatch,mismatch,"{""--font-size"": ""13px"", ""--bg"": ""#ffef72""}",dataset/samples/profile_0061_design.png,dataset/samples/profile_0061_code.png
+profile_0062,holdout,profile,match,0.976334,match,0.008384314365684986,mismatch,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2664ec"", ""--radius"": ""11px""}",dataset/samples/profile_0062_design.png,dataset/samples/profile_0062_code.png
+profile_0063,holdout,profile,mismatch,0.96822,match,4.575355649905077e-09,mismatch,mismatch,"{""--radius"": ""32px""}",dataset/samples/profile_0063_design.png,dataset/samples/profile_0063_code.png
+profile_0064,holdout,profile,match,0.999215,match,0.8731803894042969,match,match,"{""--radius"": ""13px""}",dataset/samples/profile_0064_design.png,dataset/samples/profile_0064_code.png
+profile_0065,holdout,profile,mismatch,0.893031,mismatch,0.46535757184028625,mismatch,mismatch,"{""--font-size"": ""13px""}",dataset/samples/profile_0065_design.png,dataset/samples/profile_0065_code.png
+profile_0066,holdout,profile,match,0.908323,mismatch,0.040132924914360046,mismatch,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2361e8"", ""--radius"": ""11px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0066_design.png,dataset/samples/profile_0066_code.png
+profile_0067,holdout,profile,mismatch,0.982494,match,1.534549937787233e-06,mismatch,mismatch,"{""--radius"": ""24px""}",dataset/samples/profile_0067_design.png,dataset/samples/profile_0067_code.png
+profile_0068,holdout,profile,match,0.931292,match,0.5082108974456787,match,match,"{""--bg"": ""#2365ee"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0068_design.png,dataset/samples/profile_0068_code.png
+profile_0069,holdout,profile,mismatch,0.768627,mismatch,2.563007001299411e-06,mismatch,mismatch,"{""--pad"": ""12px""}",dataset/samples/profile_0069_design.png,dataset/samples/profile_0069_code.png
+profile_0070,holdout,profile,match,0.999298,match,0.8216938972473145,match,match,"{""--radius"": ""11px""}",dataset/samples/profile_0070_design.png,dataset/samples/profile_0070_code.png
+profile_0071,holdout,profile,mismatch,0.995513,match,2.4153876438504085e-05,mismatch,mismatch,"{""--radius"": ""2px""}",dataset/samples/profile_0071_design.png,dataset/samples/profile_0071_code.png
+profile_0072,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0072_design.png,dataset/samples/profile_0072_code.png
+profile_0073,holdout,profile,mismatch,0.9955,match,8.972862815426197e-06,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/profile_0073_design.png,dataset/samples/profile_0073_code.png
+profile_0074,holdout,profile,match,0.999298,match,0.8216938972473145,match,match,"{""--radius"": ""11px""}",dataset/samples/profile_0074_design.png,dataset/samples/profile_0074_code.png
+profile_0075,holdout,profile,mismatch,0.621727,mismatch,1.7388039792731735e-12,mismatch,mismatch,"{""--pad"": ""6px"", ""--bg"": ""#ebb408""}",dataset/samples/profile_0075_design.png,dataset/samples/profile_0075_code.png
+profile_0076,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0076_design.png,dataset/samples/profile_0076_code.png
+profile_0077,holdout,profile,mismatch,0.83367,mismatch,0.17923182249069214,mismatch,mismatch,"{""--pad"": ""40px""}",dataset/samples/profile_0077_design.png,dataset/samples/profile_0077_code.png
+profile_0078,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0078_design.png,dataset/samples/profile_0078_code.png
+profile_0079,holdout,profile,mismatch,0.940302,match,0.01644447259604931,mismatch,mismatch,"{""--bg"": ""#c45cd6""}",dataset/samples/profile_0079_design.png,dataset/samples/profile_0079_code.png
+profile_0080,holdout,profile,match,0.931604,match,0.5410342216491699,match,match,"{""--pad"": ""25px"", ""--bg"": ""#2860e9"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0080_design.png,dataset/samples/profile_0080_code.png
+profile_0081,holdout,profile,mismatch,0.765139,mismatch,0.009851330891251564,mismatch,mismatch,"{""--bg"": ""#70eadc""}",dataset/samples/profile_0081_design.png,dataset/samples/profile_0081_code.png
+profile_0082,holdout,profile,match,0.930564,match,0.5226090550422668,match,match,"{""--radius"": ""11px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0082_design.png,dataset/samples/profile_0082_code.png
+profile_0083,holdout,profile,mismatch,0.768627,mismatch,2.563007001299411e-06,mismatch,mismatch,"{""--pad"": ""12px""}",dataset/samples/profile_0083_design.png,dataset/samples/profile_0083_code.png
+profile_0084,holdout,profile,match,0.913645,mismatch,0.8572271466255188,match,mismatch,"{""--radius"": ""11px"", ""--font-size"": ""16.5px""}",dataset/samples/profile_0084_design.png,dataset/samples/profile_0084_code.png
+profile_0085,holdout,profile,mismatch,0.660712,mismatch,6.4018463490356226e-06,mismatch,mismatch,"{""--bg"": ""#2d0495""}",dataset/samples/profile_0085_design.png,dataset/samples/profile_0085_code.png
+profile_0086,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0086_design.png,dataset/samples/profile_0086_code.png
+profile_0087,holdout,profile,mismatch,0.894082,mismatch,0.49133527278900146,mismatch,mismatch,"{""--font-size"": ""11px""}",dataset/samples/profile_0087_design.png,dataset/samples/profile_0087_code.png
+profile_0088,holdout,profile,match,0.975927,match,0.017961230129003525,mismatch,mismatch,"{""--pad"": ""23px"", ""--bg"": ""#2364ee"", ""--radius"": ""13px""}",dataset/samples/profile_0088_design.png,dataset/samples/profile_0088_code.png
+profile_0089,holdout,profile,mismatch,0.849906,mismatch,0.8053776025772095,match,mismatch,"{""--weight"": ""400"", ""--font-size"": ""20px""}",dataset/samples/profile_0089_design.png,dataset/samples/profile_0089_code.png
+profile_0090,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0090_design.png,dataset/samples/profile_0090_code.png
+profile_0091,holdout,profile,mismatch,0.963916,match,0.7890560030937195,match,match,"{""--weight"": ""300""}",dataset/samples/profile_0091_design.png,dataset/samples/profile_0091_code.png
+profile_0092,holdout,profile,match,0.999996,match,0.9018707275390625,match,match,"{""--bg"": ""#2761ec""}",dataset/samples/profile_0092_design.png,dataset/samples/profile_0092_code.png
+profile_0093,holdout,profile,mismatch,0.830841,mismatch,6.170241401148857e-12,mismatch,mismatch,"{""--font-size"": ""20px"", ""--bg"": ""#246269""}",dataset/samples/profile_0093_design.png,dataset/samples/profile_0093_code.png
+profile_0094,holdout,profile,match,1.0,match,0.9146925806999207,match,match,{},dataset/samples/profile_0094_design.png,dataset/samples/profile_0094_code.png
+profile_0095,holdout,profile,mismatch,0.836901,mismatch,2.7357326473631538e-11,mismatch,mismatch,"{""--font-size"": ""20px"", ""--bg"": ""#0d850f""}",dataset/samples/profile_0095_design.png,dataset/samples/profile_0095_code.png
+profile_0096,holdout,profile,match,1.0,match,0.9146926403045654,match,match,{},dataset/samples/profile_0096_design.png,dataset/samples/profile_0096_code.png
+profile_0097,holdout,profile,mismatch,0.920585,mismatch,8.836584242111201e-10,mismatch,mismatch,"{""--bg"": ""#334533""}",dataset/samples/profile_0097_design.png,dataset/samples/profile_0097_code.png
+profile_0098,holdout,profile,match,0.976907,match,0.020639145746827126,mismatch,mismatch,"{""--pad"": ""23px""}",dataset/samples/profile_0098_design.png,dataset/samples/profile_0098_code.png
+profile_0099,holdout,profile,mismatch,0.9955,match,8.972836440079845e-06,mismatch,mismatch,"{""--radius"": ""0px""}",dataset/samples/profile_0099_design.png,dataset/samples/profile_0099_code.png

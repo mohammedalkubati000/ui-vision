@@ -1,0 +1,39 @@
+rank,top20_most_confident,id,split,component,true_label,predicted_label,error_type,cnn_p_match,confidence_in_wrong_label,ssim,ssim_pred,ssim_also_wrong,change,design_image,code_image
+1,yes,form_0033,test,form,mismatch,match,missed_bug,0.9992,0.9992,0.8615,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/form_0033_design.png,dataset/samples/form_0033_code.png
+2,yes,form_0041,test,form,mismatch,match,missed_bug,0.9992,0.9992,0.8615,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/form_0041_design.png,dataset/samples/form_0041_code.png
+3,yes,form_0057,test,form,mismatch,match,missed_bug,0.9992,0.9992,0.8615,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/form_0057_design.png,dataset/samples/form_0057_code.png
+4,yes,form_0063,test,form,mismatch,match,missed_bug,0.9975,0.9975,0.9932,match,yes,"{""--weight"": ""300""}",dataset/samples/form_0063_design.png,dataset/samples/form_0063_code.png
+5,yes,alert_0021,val,alert,mismatch,match,missed_bug,0.9974,0.9974,0.9738,match,yes,"{""--weight"": ""400""}",dataset/samples/alert_0021_design.png,dataset/samples/alert_0021_code.png
+6,yes,form_0043,test,form,mismatch,match,missed_bug,0.9919,0.9919,0.7864,mismatch,no,"{""--pad"": ""48px"", ""--font-size"": ""20px""}",dataset/samples/form_0043_design.png,dataset/samples/form_0043_code.png
+7,yes,profile_0062,holdout,profile,match,mismatch,false_alarm,0.0084,0.9916,0.9763,match,no,"{""--pad"": ""23px"", ""--bg"": ""#2664ec"", ""--radius"": ""11px""}",dataset/samples/profile_0062_design.png,dataset/samples/profile_0062_code.png
+8,yes,form_0019,test,form,mismatch,match,missed_bug,0.9877,0.9877,0.7881,mismatch,no,"{""--weight"": ""900"", ""--pad"": ""48px""}",dataset/samples/form_0019_design.png,dataset/samples/form_0019_code.png
+9,yes,profile_0004,holdout,profile,match,mismatch,false_alarm,0.0135,0.9865,0.9056,mismatch,yes,"{""--pad"": ""23px"", ""--bg"": ""#2361ee"", ""--font-size"": ""16.5px""}",dataset/samples/profile_0004_design.png,dataset/samples/profile_0004_code.png
+10,yes,form_0059,test,form,mismatch,match,missed_bug,0.9821,0.9821,0.7913,mismatch,no,"{""--pad"": ""12px"", ""--radius"": ""0px""}",dataset/samples/form_0059_design.png,dataset/samples/form_0059_code.png
+11,yes,profile_0088,holdout,profile,match,mismatch,false_alarm,0.018,0.982,0.9759,match,no,"{""--pad"": ""23px"", ""--bg"": ""#2364ee"", ""--radius"": ""13px""}",dataset/samples/profile_0088_design.png,dataset/samples/profile_0088_code.png
+12,yes,profile_0014,holdout,profile,match,mismatch,false_alarm,0.0206,0.9794,0.9769,match,no,"{""--pad"": ""23px""}",dataset/samples/profile_0014_design.png,dataset/samples/profile_0014_code.png
+13,yes,profile_0098,holdout,profile,match,mismatch,false_alarm,0.0206,0.9794,0.9769,match,no,"{""--pad"": ""23px""}",dataset/samples/profile_0098_design.png,dataset/samples/profile_0098_code.png
+14,yes,profile_0018,holdout,profile,match,mismatch,false_alarm,0.0244,0.9756,0.9759,match,no,"{""--pad"": ""23px"", ""--bg"": ""#2862ed"", ""--radius"": ""13px""}",dataset/samples/profile_0018_design.png,dataset/samples/profile_0018_code.png
+15,yes,form_0003,test,form,mismatch,match,missed_bug,0.9755,0.9755,0.863,mismatch,no,"{""--weight"": ""900""}",dataset/samples/form_0003_design.png,dataset/samples/form_0003_code.png
+16,yes,form_0013,test,form,mismatch,match,missed_bug,0.9755,0.9755,0.863,mismatch,no,"{""--weight"": ""900""}",dataset/samples/form_0013_design.png,dataset/samples/form_0013_code.png
+17,yes,form_0017,test,form,mismatch,match,missed_bug,0.9755,0.9755,0.863,mismatch,no,"{""--weight"": ""800""}",dataset/samples/form_0017_design.png,dataset/samples/form_0017_code.png
+18,yes,form_0055,test,form,mismatch,match,missed_bug,0.9755,0.9755,0.863,mismatch,no,"{""--weight"": ""900""}",dataset/samples/form_0055_design.png,dataset/samples/form_0055_code.png
+19,yes,form_0083,test,form,mismatch,match,missed_bug,0.9755,0.9755,0.863,mismatch,no,"{""--weight"": ""900""}",dataset/samples/form_0083_design.png,dataset/samples/form_0083_code.png
+20,yes,profile_0066,holdout,profile,match,mismatch,false_alarm,0.0401,0.9599,0.9083,mismatch,yes,"{""--pad"": ""23px"", ""--bg"": ""#2361e8"", ""--radius"": ""11px"", ""--font-size"": ""15.5px""}",dataset/samples/profile_0066_design.png,dataset/samples/profile_0066_code.png
+21,no,profile_0026,holdout,profile,match,mismatch,false_alarm,0.1003,0.8997,0.9818,match,no,"{""--pad"": ""25px"", ""--radius"": ""13px""}",dataset/samples/profile_0026_design.png,dataset/samples/profile_0026_code.png
+22,no,form_0095,test,form,mismatch,match,missed_bug,0.8819,0.8819,0.8195,mismatch,no,"{""--font-size"": ""22px""}",dataset/samples/form_0095_design.png,dataset/samples/form_0095_code.png
+23,no,form_0061,test,form,mismatch,match,missed_bug,0.8532,0.8532,0.7629,mismatch,no,"{""--pad"": ""8px"", ""--font-size"": ""22px""}",dataset/samples/form_0061_design.png,dataset/samples/form_0061_code.png
+24,no,profile_0034,holdout,profile,match,mismatch,false_alarm,0.1617,0.8383,0.9825,match,no,"{""--pad"": ""25px"", ""--bg"": ""#2264e8""}",dataset/samples/profile_0034_design.png,dataset/samples/profile_0034_code.png
+25,no,profile_0089,holdout,profile,mismatch,match,missed_bug,0.8054,0.8054,0.8499,mismatch,no,"{""--weight"": ""400"", ""--font-size"": ""20px""}",dataset/samples/profile_0089_design.png,dataset/samples/profile_0089_code.png
+26,no,profile_0027,holdout,profile,mismatch,match,missed_bug,0.7891,0.7891,0.9639,match,yes,"{""--weight"": ""400""}",dataset/samples/profile_0027_design.png,dataset/samples/profile_0027_code.png
+27,no,profile_0043,holdout,profile,mismatch,match,missed_bug,0.7891,0.7891,0.9639,match,yes,"{""--weight"": ""400""}",dataset/samples/profile_0043_design.png,dataset/samples/profile_0043_code.png
+28,no,profile_0047,holdout,profile,mismatch,match,missed_bug,0.7891,0.7891,0.9639,match,yes,"{""--weight"": ""300""}",dataset/samples/profile_0047_design.png,dataset/samples/profile_0047_code.png
+29,no,profile_0091,holdout,profile,mismatch,match,missed_bug,0.7891,0.7891,0.9639,match,yes,"{""--weight"": ""300""}",dataset/samples/profile_0091_design.png,dataset/samples/profile_0091_code.png
+30,no,profile_0003,holdout,profile,mismatch,match,missed_bug,0.7582,0.7582,0.8916,mismatch,no,"{""--weight"": ""900""}",dataset/samples/profile_0003_design.png,dataset/samples/profile_0003_code.png
+31,no,profile_0012,holdout,profile,match,mismatch,false_alarm,0.2545,0.7455,0.9824,match,no,"{""--pad"": ""25px""}",dataset/samples/profile_0012_design.png,dataset/samples/profile_0012_code.png
+32,no,profile_0050,holdout,profile,match,mismatch,false_alarm,0.2545,0.7455,0.9824,match,no,"{""--pad"": ""25px""}",dataset/samples/profile_0050_design.png,dataset/samples/profile_0050_code.png
+33,no,profile_0049,holdout,profile,mismatch,match,missed_bug,0.7304,0.7304,0.8445,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/profile_0049_design.png,dataset/samples/profile_0049_code.png
+34,no,alert_0017,val,alert,mismatch,match,missed_bug,0.7239,0.7239,0.691,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/alert_0017_design.png,dataset/samples/alert_0017_code.png
+35,no,alert_0027,val,alert,mismatch,match,missed_bug,0.7239,0.7239,0.691,mismatch,no,"{""--font-size"": ""20px""}",dataset/samples/alert_0027_design.png,dataset/samples/alert_0027_code.png
+36,no,form_0075,test,form,mismatch,match,missed_bug,0.7174,0.7174,0.7485,mismatch,no,"{""--pad"": ""6px""}",dataset/samples/form_0075_design.png,dataset/samples/form_0075_code.png
+37,no,form_0081,test,form,mismatch,match,missed_bug,0.7174,0.7174,0.7485,mismatch,no,"{""--pad"": ""6px""}",dataset/samples/form_0081_design.png,dataset/samples/form_0081_code.png
+38,no,profile_0039,holdout,profile,mismatch,match,missed_bug,0.5557,0.5557,0.8962,mismatch,no,"{""--font-size"": ""12px""}",dataset/samples/profile_0039_design.png,dataset/samples/profile_0039_code.png

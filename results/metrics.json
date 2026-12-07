@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "positive_class": "mismatch",
+    "ssim_threshold": 0.921,
+    "ssim_threshold_rederived_from_train_plus_val": 0.921,
+    "cnn_decision_rule": "p(match) >= 0.5",
+    "checkpoint": "models/best.pt",
+    "checkpoint_md5": "6644df4e902815909aea144f6872233d",
+    "torch": "2.15.0+cu132",
+    "splits": {
+      "val": {
+        "components": [
+          "alert"
+        ],
+        "n": 100
+      },
+      "test": {
+        "components": [
+          "form"
+        ],
+        "n": 100
+      },
+      "holdout": {
+        "components": [
+          "profile"
+        ],
+        "n": 100
+      }
+    },
+    "caveats": [
+      "val: best epoch was chosen on val, so the CNN val score is optimistic.",
+      "test (form): error analysis was done on test before the hold-out existed, so test is less clean.",
+      "Hybrid rule (match only if SSIM and CNN agree) was designed after seeing test errors: treat as exploratory.",
+      "holdout (profile): never used for training, threshold selection, epoch selection or rule design.",
+      "~57-65 of every 100 pairs per component are unique (duplicates exist); 1 pair is not exactly 1%."
+    ]
+  },
+  "metrics": [
+    {
+      "split": "val",
+      "model": "SSIM",
+      "n": 100,
+      "accuracy": 0.8,
+      "precision_mismatch": 0.8,
+      "recall_mismatch": 0.8,
+      "f1_mismatch": 0.8000000000000002,
+      "precision_match": 0.8,
+      "recall_match": 0.8,
+      "f1_match": 0.8000000000000002,
+      "macro_f1": 0.8000000000000002,
+      "TP_mismatch_found": 40,
+      "FN_missed_bug": 10,
+      "FP_false_alarm": 10,
+      "TN_match_ok": 40
+    },
+    {
+      "split": "val",
+      "model": "CNN",
+      "n": 100,
+      "accuracy": 0.97,
+      "precision_mismatch": 1.0,
+      "recall_mismatch": 0.94,
+      "f1_mismatch": 0.9690721649484536,
+      "precision_match": 0.9433962264150944,
+      "recall_match": 1.0,
+      "f1_match": 0.970873786407767,
+      "macro_f1": 0.9699729756781104,
+      "TP_mismatch_found": 47,
+      "FN_missed_bug": 3,
+      "FP_false_alarm": 0,
+      "TN_match_ok": 50
+    },
+    {
+      "split": "val",
+      "model": "Hybrid",
+      "n": 100,
+      "accuracy": 0.89,
+      "precision_mismatch": 0.8305084745762712,
+      "recall_mismatch": 0.98,
+      "f1_mismatch": 0.8990825688073395,
+      "precision_match": 0.975609756097561,
+      "recall_match": 0.8,
+      "f1_match": 0.8791208791208791,
+      "macro_f1": 0.8891017239641092,
+      "TP_mismatch_found": 49,
+      "FN_missed_bug": 1,
+      "FP_false_alarm": 10,
+      "TN_match_ok": 40
+    },
+    {
+      "split": "test",
+      "model": "SSIM",
+      "n": 100,
+      "accuracy": 0.87,
+      "precision_mismatch": 1.0,
+      "recall_mismatch": 0.74,
+      "f1_mismatch": 0.8505747126436781,
+      "precision_match": 0.7936507936507936,
+      "recall_match": 1.0,
+      "f1_match": 0.8849557522123894,
+      "macro_f1": 0.8677652324280338,
+      "TP_mismatch_found": 37,
+      "FN_missed_bug": 13,
+      "FP_false_alarm": 0,
+      "TN_match_ok": 50
+    },
+    {
+      "split": "test",
+      "model": "CNN",
+      "n": 100,
+      "accuracy": 0.84,
+      "precision_mismatch": 1.0,
+      "recall_mismatch": 0.68,
+      "f1_mismatch": 0.8095238095238095,
+      "precision_match": 0.7575757575757576,
+      "recall_match": 1.0,
+      "f1_match": 0.8620689655172413,
+      "macro_f1": 0.8357963875205254,
+      "TP_mismatch_found": 34,
+      "FN_missed_bug": 16,
+      "FP_false_alarm": 0,
+      "TN_match_ok": 50
+    },
+    {
+      "split": "test",
+      "model": "Hybrid",
+      "n": 100,
+      "accuracy": 0.99,
+      "precision_mismatch": 1.0,
+      "recall_mismatch": 0.98,
+      "f1_mismatch": 0.98989898989899,
+      "precision_match": 0.9803921568627451,
+      "recall_match": 1.0,
+      "f1_match": 0.99009900990099,
+      "macro_f1": 0.98999899989999,
+      "TP_mismatch_found": 49,
+      "FN_missed_bug": 1,
+      "FP_false_alarm": 0,
+      "TN_match_ok": 50
+    },
+    {
+      "split": "holdout",
+      "model": "SSIM",
+      "n": 100,
+      "accuracy": 0.74,
+      "precision_mismatch": 0.8157894736842105,
+      "recall_mismatch": 0.62,
+      "f1_mismatch": 0.7045454545454546,
+      "precision_match": 0.6935483870967742,
+      "recall_match": 0.86,
+      "f1_match": 0.7678571428571428,
+      "macro_f1": 0.7362012987012987,
+      "TP_mismatch_found": 31,
+      "FN_missed_bug": 19,
+      "FP_false_alarm": 7,
+      "TN_match_ok": 43
+    },
+    {
+      "split": "holdout",
+      "model": "CNN",
+      "n": 100,
+      "accuracy": 0.81,
+      "precision_mismatch": 0.7924528301886793,
+      "recall_mismatch": 0.84,
+      "f1_mismatch": 0.8155339805825242,
+      "precision_match": 0.8297872340425532,
+      "recall_match": 0.78,
+      "f1_match": 0.8041237113402062,
+      "macro_f1": 0.8098288459613652,
+      "TP_mismatch_found": 42,
+      "FN_missed_bug": 8,
+      "FP_false_alarm": 11,
+      "TN_match_ok": 39
+    },
+    {
+      "split": "holdout",
+      "model": "Hybrid",
+      "n": 100,
+      "accuracy": 0.8,
+      "precision_mismatch": 0.7419354838709677,
+      "recall_mismatch": 0.92,
+      "f1_mismatch": 0.8214285714285714,
+      "precision_match": 0.8947368421052632,
+      "recall_match": 0.68,
+      "f1_match": 0.7727272727272727,
+      "macro_f1": 0.797077922077922,
+      "TP_mismatch_found": 46,
+      "FN_missed_bug": 4,
+      "FP_false_alarm": 16,
+      "TN_match_ok": 34
+    }
+  ]
+}

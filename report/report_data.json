@@ -1,0 +1,286 @@
+{
+ "metrics": {
+  "val": {
+   "SSIM": {
+    "acc": "0.80",
+    "prec": "0.80",
+    "rec": "0.80",
+    "f1": "0.80",
+    "tp": "40",
+    "fn": "10",
+    "fp": "10",
+    "tn": "40"
+   },
+   "CNN": {
+    "acc": "0.97",
+    "prec": "1.00",
+    "rec": "0.94",
+    "f1": "0.97",
+    "tp": "47",
+    "fn": "3",
+    "fp": "0",
+    "tn": "50"
+   },
+   "Hybrid": {
+    "acc": "0.89",
+    "prec": "0.83",
+    "rec": "0.98",
+    "f1": "0.90",
+    "tp": "49",
+    "fn": "1",
+    "fp": "10",
+    "tn": "40"
+   }
+  },
+  "test": {
+   "SSIM": {
+    "acc": "0.87",
+    "prec": "1.00",
+    "rec": "0.74",
+    "f1": "0.85",
+    "tp": "37",
+    "fn": "13",
+    "fp": "0",
+    "tn": "50"
+   },
+   "CNN": {
+    "acc": "0.84",
+    "prec": "1.00",
+    "rec": "0.68",
+    "f1": "0.81",
+    "tp": "34",
+    "fn": "16",
+    "fp": "0",
+    "tn": "50"
+   },
+   "Hybrid": {
+    "acc": "0.99",
+    "prec": "1.00",
+    "rec": "0.98",
+    "f1": "0.99",
+    "tp": "49",
+    "fn": "1",
+    "fp": "0",
+    "tn": "50"
+   }
+  },
+  "holdout": {
+   "SSIM": {
+    "acc": "0.74",
+    "prec": "0.82",
+    "rec": "0.62",
+    "f1": "0.70",
+    "tp": "31",
+    "fn": "19",
+    "fp": "7",
+    "tn": "43"
+   },
+   "CNN": {
+    "acc": "0.81",
+    "prec": "0.79",
+    "rec": "0.84",
+    "f1": "0.82",
+    "tp": "42",
+    "fn": "8",
+    "fp": "11",
+    "tn": "39"
+   },
+   "Hybrid": {
+    "acc": "0.80",
+    "prec": "0.74",
+    "rec": "0.92",
+    "f1": "0.82",
+    "tp": "46",
+    "fn": "4",
+    "fp": "16",
+    "tn": "34"
+   }
+  }
+ },
+ "stats": {
+  "val": {
+   "rows": 100,
+   "distinct": 63,
+   "cnn_raw": "0.97",
+   "ssim_raw": "0.80",
+   "cnn_adj": "0.97",
+   "ssim_adj": "0.78",
+   "ci_cnn": "0.92-0.99",
+   "ci_ssim": "0.71-0.87",
+   "p": 0.0002,
+   "cnn_only": 19,
+   "ssim_only": 2
+  },
+  "test": {
+   "rows": 100,
+   "distinct": 57,
+   "cnn_raw": "0.84",
+   "ssim_raw": "0.87",
+   "cnn_adj": "0.84",
+   "ssim_adj": "0.82",
+   "ci_cnn": "0.76-0.90",
+   "ci_ssim": "0.79-0.92",
+   "p": 0.7011,
+   "cnn_only": 12,
+   "ssim_only": 15
+  },
+  "holdout": {
+   "rows": 100,
+   "distinct": 63,
+   "cnn_raw": "0.81",
+   "ssim_raw": "0.74",
+   "cnn_adj": "0.78",
+   "ssim_adj": "0.75",
+   "ci_cnn": "0.72-0.87",
+   "ci_ssim": "0.65-0.82",
+   "p": 0.2962,
+   "cnn_only": 20,
+   "ssim_only": 13
+  }
+ },
+ "errors": [
+  {
+   "case": "E01",
+   "split": "val",
+   "type": "Missed Bug",
+   "change": "weight=400",
+   "cnn": "0.997 \u2192 match",
+   "ssim": "0.974 \u2192 match",
+   "brief": "Heading lighter in code; rest unchanged"
+  },
+  {
+   "case": "E22",
+   "split": "holdout",
+   "type": "Missed Bug",
+   "change": "weight=400",
+   "cnn": "0.789 \u2192 match",
+   "ssim": "0.964 \u2192 match",
+   "brief": "Name line regular weight vs bold; rest unchanged"
+  },
+  {
+   "case": "E02",
+   "split": "val",
+   "type": "Missed Bug",
+   "change": "font-size=20px",
+   "cnn": "0.724 \u2192 match",
+   "ssim": "0.691 \u2192 mismatch",
+   "brief": "Text larger, body wraps to two lines, box taller"
+  },
+  {
+   "case": "E03",
+   "split": "test",
+   "type": "Missed Bug",
+   "change": "font-size=20px",
+   "cnn": "0.999 \u2192 match",
+   "ssim": "0.862 \u2192 mismatch",
+   "brief": "Label larger, fields slightly lower, card taller"
+  },
+  {
+   "case": "E27",
+   "split": "holdout",
+   "type": "Missed Bug",
+   "change": "font-size=12px",
+   "cnn": "0.556 \u2192 match",
+   "ssim": "0.896 \u2192 mismatch",
+   "brief": "Text clearly smaller; card size unchanged"
+  },
+  {
+   "case": "E05",
+   "split": "test",
+   "type": "Missed Bug",
+   "change": "pad=48px, font-size=20px",
+   "cnn": "0.992 \u2192 match",
+   "ssim": "0.786 \u2192 mismatch",
+   "brief": "Card clearly larger with more padding; larger label"
+  },
+  {
+   "case": "E07",
+   "split": "test",
+   "type": "Missed Bug",
+   "change": "pad=12px, radius=0px",
+   "cnn": "0.982 \u2192 match",
+   "ssim": "0.791 \u2192 mismatch",
+   "brief": "Card smaller, tighter padding, square corners"
+  },
+  {
+   "case": "E13",
+   "split": "holdout",
+   "type": "False Alarm",
+   "change": "pad=23px, bg=#2664ec, radius=11px",
+   "cnn": "0.008 \u2192 mismatch",
+   "ssim": "0.976 \u2192 match",
+   "brief": "Looks identical; code card 2 px smaller"
+  },
+  {
+   "case": "E16",
+   "split": "holdout",
+   "type": "False Alarm",
+   "change": "pad=23px",
+   "cnn": "0.021 \u2192 mismatch",
+   "ssim": "0.977 \u2192 match",
+   "brief": "Looks identical; code card 2 px smaller (padding is the only change)"
+  },
+  {
+   "case": "E14",
+   "split": "holdout",
+   "type": "False Alarm",
+   "change": "pad=23px, bg=#2361ee, font-size=16.5px",
+   "cnn": "0.013 \u2192 mismatch",
+   "ssim": "0.906 \u2192 mismatch",
+   "brief": "Looks identical; code card 2 px smaller (SSIM also below threshold)"
+  }
+ ],
+ "counts": {
+  "err_rows": 38,
+  "err_val": 3,
+  "err_test": 16,
+  "err_holdout": 19,
+  "missed": 27,
+  "false_alarm": 11,
+  "cases": 27,
+  "distinct_images": 25,
+  "also_ssim_wrong": 8
+ },
+ "patterns": {
+  "weight": {
+   "rows": 16,
+   "cnn": 12,
+   "ssim": 6
+  },
+  "fs20": {
+   "rows": 6,
+   "cnn": 6,
+   "ssim": 0
+  },
+  "fs_ok": {
+   "rows": 13,
+   "cnn": 0,
+   "ssim": 0
+  },
+  "radius": {
+   "rows": 22,
+   "cnn": 0,
+   "ssim": 22
+  },
+  "bg": {
+   "rows": 17,
+   "cnn": 0,
+   "ssim": 8
+  }
+ },
+ "pad": {
+  "valtest": {
+   "n": 24,
+   "flagged": 0
+  },
+  "holdout": {
+   "n": 15,
+   "flagged": 11
+  },
+  "p23": {
+   "n": 7,
+   "flagged": 7
+  }
+ },
+ "miss_p_match_mean": 0.87
+}

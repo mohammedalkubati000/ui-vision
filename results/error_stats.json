@@ -1,0 +1,93 @@
+{
+  "val": {
+    "rows": 100,
+    "unique_rendered_pairs": 63,
+    "accuracy_all_rows": {
+      "SSIM": 0.8,
+      "CNN": 0.97,
+      "Hybrid": 0.89
+    },
+    "accuracy_unique_pairs": {
+      "SSIM": 0.7778,
+      "CNN": 0.9683,
+      "Hybrid": 0.8889
+    },
+    "accuracy_95ci_wilson": {
+      "CNN": [
+        0.9155,
+        0.9897
+      ],
+      "SSIM": [
+        0.7112,
+        0.8666
+      ]
+    },
+    "paired_cnn_vs_ssim": {
+      "cnn_only_correct": 19,
+      "ssim_only_correct": 2,
+      "mcnemar_exact_p_two_sided": 0.0002
+    }
+  },
+  "test": {
+    "rows": 100,
+    "unique_rendered_pairs": 57,
+    "accuracy_all_rows": {
+      "SSIM": 0.87,
+      "CNN": 0.84,
+      "Hybrid": 0.99
+    },
+    "accuracy_unique_pairs": {
+      "SSIM": 0.8246,
+      "CNN": 0.8421,
+      "Hybrid": 0.9825
+    },
+    "accuracy_95ci_wilson": {
+      "CNN": [
+        0.7558,
+        0.899
+      ],
+      "SSIM": [
+        0.7902,
+        0.9224
+      ]
+    },
+    "paired_cnn_vs_ssim": {
+      "cnn_only_correct": 12,
+      "ssim_only_correct": 15,
+      "mcnemar_exact_p_two_sided": 0.7011
+    }
+  },
+  "holdout": {
+    "rows": 100,
+    "unique_rendered_pairs": 63,
+    "accuracy_all_rows": {
+      "SSIM": 0.74,
+      "CNN": 0.81,
+      "Hybrid": 0.8
+    },
+    "accuracy_unique_pairs": {
+      "SSIM": 0.746,
+      "CNN": 0.7778,
+      "Hybrid": 0.7778
+    },
+    "accuracy_95ci_wilson": {
+      "CNN": [
+        0.7222,
+        0.8749
+      ],
+      "SSIM": [
+        0.6463,
+        0.816
+      ]
+    },
+    "paired_cnn_vs_ssim": {
+      "cnn_only_correct": 20,
+      "ssim_only_correct": 13,
+      "mcnemar_exact_p_two_sided": 0.2962
+    }
+  },
+  "cnn_errors": {
+    "rows": 38,
+    "unique_rendered_pairs": 25
+  }
+}

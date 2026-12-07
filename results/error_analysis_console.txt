@@ -1,0 +1,65 @@
+CNN errors on val+test+holdout: 38 (>= 20 required: OK)
+unique (component, change) pairs among them: 27  (identical rendering inputs are counted once per row)
+
+== errors by split and type ==
+  val      missed_bug= 3  false_alarm= 0
+  test     missed_bug=16  false_alarm= 0
+  holdout  missed_bug= 8  false_alarm=11
+
+== agreement with the SSIM baseline == 
+  CNN wrong & SSIM also wrong: 8   CNN wrong & SSIM right: 30
+  (the opposite: SSIM wrong & CNN right on 51 pairs)
+
+== missed bugs: CNN said match on a true mismatch, by changed CSS variable (pooled) ==
+  --bg         wrong  0 / 40  (0%)
+  --font-size  wrong 11 / 42  (26%)
+  --pad        wrong  6 / 49  (12%)
+  --radius     wrong  1 / 39  (3%)
+  --weight     wrong 14 / 34  (41%)
+
+== false alarms: CNN said mismatch on a true match, by perturbed CSS variable (pooled) ==
+  --bg         wrong  6 / 38  (16%)
+  --font-size  wrong  2 / 47  (4%)
+  --pad        wrong 11 / 39  (28%)
+  --radius     wrong  5 / 49  (10%)
+  (one pair can change several variables, so the rows overlap and do not sum to the error count)
+
+== missed-bug rate by number of CSS variables changed in the mismatch ==
+   1 variable(s): missed 22 / 96  (23%)
+   2 variable(s): missed  5 / 54  (9%)
+
+== repeated (variable=value) settings among errors (>= 3 errors), errors / all pairs with that setting in the same split and true label ==
+  holdout  true=match    --pad=23px   wrong  7 /  7  (100%)
+  test     true=mismatch --weight=900    wrong  5 /  5  (100%)
+  test     true=mismatch --font-size=20px   wrong  4 /  8  (50%)
+  holdout  true=match    --pad=25px   wrong  4 /  8  (50%)
+  holdout  true=match    --radius=13px   wrong  3 /  7  (43%)
+  holdout  true=mismatch --weight=400    wrong  3 /  3  (100%)
+
+== SSIM of true mismatches == mean SSIM when CNN caught it: 0.837 (n=123); when CNN missed it: 0.853 (n=27)
+== CNN p(match) on its errors == false alarms: mean 0.08 (n=11);  missed bugs: mean 0.87 (n=27)
+
+== top 20 most confident CNN errors (all 38 are in results/errors_cnn.csv) ==
+ 1. form_0033    test    true=mismatch pred=match    p(match)=1.00 ssim=0.862 ssim_also_wrong=no  {"--font-size": "20px"}
+ 2. form_0041    test    true=mismatch pred=match    p(match)=1.00 ssim=0.862 ssim_also_wrong=no  {"--font-size": "20px"}
+ 3. form_0057    test    true=mismatch pred=match    p(match)=1.00 ssim=0.862 ssim_also_wrong=no  {"--font-size": "20px"}
+ 4. form_0063    test    true=mismatch pred=match    p(match)=1.00 ssim=0.993 ssim_also_wrong=yes {"--weight": "300"}
+ 5. alert_0021   val     true=mismatch pred=match    p(match)=1.00 ssim=0.974 ssim_also_wrong=yes {"--weight": "400"}
+ 6. form_0043    test    true=mismatch pred=match    p(match)=0.99 ssim=0.786 ssim_also_wrong=no  {"--pad": "48px", "--font-size": "20px"}
+ 7. profile_0062 holdout true=match    pred=mismatch p(match)=0.01 ssim=0.976 ssim_also_wrong=no  {"--pad": "23px", "--bg": "#2664ec", "--radius": "11px"}
+ 8. form_0019    test    true=mismatch pred=match    p(match)=0.99 ssim=0.788 ssim_also_wrong=no  {"--weight": "900", "--pad": "48px"}
+ 9. profile_0004 holdout true=match    pred=mismatch p(match)=0.01 ssim=0.906 ssim_also_wrong=yes {"--pad": "23px", "--bg": "#2361ee", "--font-size": "16.5px"}
+10. form_0059    test    true=mismatch pred=match    p(match)=0.98 ssim=0.791 ssim_also_wrong=no  {"--pad": "12px", "--radius": "0px"}
+11. profile_0088 holdout true=match    pred=mismatch p(match)=0.02 ssim=0.976 ssim_also_wrong=no  {"--pad": "23px", "--bg": "#2364ee", "--radius": "13px"}
+12. profile_0014 holdout true=match    pred=mismatch p(match)=0.02 ssim=0.977 ssim_also_wrong=no  {"--pad": "23px"}
+13. profile_0098 holdout true=match    pred=mismatch p(match)=0.02 ssim=0.977 ssim_also_wrong=no  {"--pad": "23px"}
+14. profile_0018 holdout true=match    pred=mismatch p(match)=0.02 ssim=0.976 ssim_also_wrong=no  {"--pad": "23px", "--bg": "#2862ed", "--radius": "13px"}
+15. form_0003    test    true=mismatch pred=match    p(match)=0.98 ssim=0.863 ssim_also_wrong=no  {"--weight": "900"}
+16. form_0013    test    true=mismatch pred=match    p(match)=0.98 ssim=0.863 ssim_also_wrong=no  {"--weight": "900"}
+17. form_0017    test    true=mismatch pred=match    p(match)=0.98 ssim=0.863 ssim_also_wrong=no  {"--weight": "800"}
+18. form_0055    test    true=mismatch pred=match    p(match)=0.98 ssim=0.863 ssim_also_wrong=no  {"--weight": "900"}
+19. form_0083    test    true=mismatch pred=match    p(match)=0.98 ssim=0.863 ssim_also_wrong=no  {"--weight": "900"}
+20. profile_0066 holdout true=match    pred=mismatch p(match)=0.04 ssim=0.908 ssim_also_wrong=yes {"--pad": "23px", "--bg": "#2361e8", "--radius": "11px", "--font-size": "15.5px"}
+
+wrote results/errors_cnn.csv and results/error_patterns.csv
+NOTE: patterns are metadata statistics; no manual visual inspection is claimed here.
